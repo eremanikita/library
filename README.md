@@ -111,7 +111,6 @@ ai-service (FastAPI + sentence-transformers, CPU)
 | `npm run seed` | создание и наполнение `data/library.db` (идемпотентен) |
 | `npm run reindex` | вычисление эмбеддингов всех книг через ai-service (`--force` — пересчитать) |
 | `npm run evaluate` | оценка качества ИИ (19 кейсов) → отчёт `docs/оценка-ИИ.md` |
-| `npm run lint` | линтер Next.js |
 
 ## Переменные окружения
 
@@ -137,7 +136,7 @@ ai-service (FastAPI + sentence-transformers, CPU)
   метаданных (каталог PG и зеркало [aleph.gutenberg.org](https://aleph.gutenberg.org)).
   Все тексты — общественное достояние (Public Domain).
 - **[intfloat/multilingual-e5-small](https://huggingface.co/intfloat/multilingual-e5-small)**
-  — модель эмбеддингов, лицензия MIT; запускается через
+  — модель эмбеддингов, лицензия Apache-2.0; запускается через
   [sentence-transformers](https://www.sbert.net) на CPU.
 - **Документация проекта**: [Пояснительная записка](docs/Пояснительная_записка.md),
   [Руководство пользователя](docs/руководство-пользователя.md),
