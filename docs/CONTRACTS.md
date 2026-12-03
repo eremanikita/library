@@ -34,7 +34,7 @@
 | `GET /api/books/:id` | `BookDetail`, 404 если нет |
 | `GET /api/books/:id/content?page=N` | `ReaderPage` (страница читалки) |
 | `GET /api/books/:id/similar?limit=6` | **ИИ**: `SimilarResponse`. Работает на предвычисленных эмбеддингах — быстро; при недоступности — `degraded:true` + сообщение |
-| `POST /api/semantic-search` | **ИИ**: `{ items, tookMs, ... }` — живой вызов сервиса эмбеддингов. **rate-limit 30 req/мин/IP**, таймаут 8 с, тело `{ "query": "..." }` (query ≤ 300 симв.) |
+| `POST /api/semantic-search` | **ИИ**: `{ items, tookMs, ... }` — живой вызов сервиса эмбеддингов. **rate-limit 30 req/мин/IP**, таймаут 10 с (`EMBEDDINGS_TIMEOUT_MS`), тело `{ "query": "..." }` (query ≤ 300 симв.) |
 | `GET /api/bookmarks` / `POST /api/bookmarks { bookId }` | закладки анонимного пользователя (cookie `reader_token`, httpOnly, 180 дней, создаётся автоматически) |
 | `DELETE /api/bookmarks/:bookId` | снять закладку |
 | `GET /api/reading-progress` / `PUT /api/reading-progress { bookId, page }` | позиция чтения (обезличенная, по токену) |

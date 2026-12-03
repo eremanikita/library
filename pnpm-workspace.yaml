@@ -1,0 +1,10 @@
+# Конфигурация pnpm (с pnpm 11+ все настройки живут здесь, а не в package.json).
+# allowBuilds: явное разрешение postinstall-скриптов конкретных зависимостей
+# (esbuild и sharp устанавливают нативные бинарники; @tailwindcss/oxide и
+# unrs-resolver — опциональные нативные ускорители). pnpm 12 в CI считает
+# непросмотренные build-скрипты фатальной ошибкой (strictDepBuilds).
+allowBuilds:
+  esbuild: true
+  sharp: true
+  '@tailwindcss/oxide': true
+  unrs-resolver: true
