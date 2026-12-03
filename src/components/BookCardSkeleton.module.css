@@ -1,0 +1,53 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px;
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+}
+
+.cover {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  border-radius: var(--radius-sm);
+}
+
+.line {
+  height: 14px;
+  border-radius: 6px;
+}
+
+.title {
+  width: 92%;
+}
+
+.short {
+  width: 64%;
+  height: 12px;
+}
+
+.tiny {
+  width: 44%;
+  height: 11px;
+}
+
+.chips {
+  display: flex;
+  gap: 6px;
+}
+
+.chip {
+  width: 64px;
+  height: 18px;
+  border-radius: 999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cover,
+  .line,
+  .chip {
+    background: var(--skeleton-base);
+  }
+}

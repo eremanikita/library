@@ -1,0 +1,49 @@
+.section {
+  margin-top: 56px;
+  padding-top: 32px;
+  border-top: 1px solid var(--border);
+}
+
+.headingRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.heading {
+  font-size: 24px;
+  margin: 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 16px;
+}
+
+.gridDim {
+  opacity: 0.55;
+}
+
+@media (min-width: 640px) {
+  .grid {
+    grid-template-columns: repeat(auto-fill, minmax(172px, 1fr));
+    gap: 20px;
+  }
+}
+
+.score {
+  font-variant-numeric: tabular-nums;
+  backdrop-filter: blur(4px);
+  background: color-mix(in srgb, var(--bg-elev) 80%, transparent);
+}
+
+.retry {
+  margin-left: 10px;
+}
+
+.empty {
+  color: var(--text-muted);
+}

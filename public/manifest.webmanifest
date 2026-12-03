@@ -1,0 +1,40 @@
+{
+  "name": "Читальня — библиотека общественного достояния",
+  "short_name": "Читальня",
+  "description": "Электронная библиотека книг из общественного достояния: каталог, читалка, поиск по смыслу и личная полка.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f3ecdd",
+  "theme_color": "#7c2536",
+  "lang": "ru",
+  "dir": "ltr",
+  "categories": ["books", "education"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Моя полка",
+      "short_name": "Полка",
+      "url": "/shelf"
+    },
+    {
+      "name": "О проекте",
+      "short_name": "О проекте",
+      "url": "/about"
+    }
+  ]
+}

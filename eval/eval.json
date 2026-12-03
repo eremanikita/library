@@ -1,0 +1,106 @@
+[
+  {
+    "type": "similar",
+    "bookId": 1399,
+    "expectIds": [2600, 2554, 2638],
+    "note": "Анна Каренина (Толстой) → Толстой и Достоевский"
+  },
+  {
+    "type": "similar",
+    "bookId": 2554,
+    "expectIds": [2638, 8117, 600, 2197],
+    "note": "Преступление и наказание → другие романы Достоевского"
+  },
+  {
+    "type": "similar",
+    "bookId": 1342,
+    "expectIds": [161, 158, 105],
+    "note": "Гордость и предубеждение (Остин) → другие романы Остин"
+  },
+  {
+    "type": "similar",
+    "bookId": 1661,
+    "expectIds": [2852, 244, 2097],
+    "note": "Шерлок Холмс → другие книги о Холмсе"
+  },
+  {
+    "type": "similar",
+    "bookId": 36,
+    "expectIds": [5230, 35],
+    "note": "Война миров (Уэллс) → другая научная фантастика Уэллса"
+  },
+  {
+    "type": "similar",
+    "bookId": 74,
+    "expectIds": [76, 1837],
+    "note": "Том Сойер (Твен) → другие книги Твена"
+  },
+  {
+    "type": "similar",
+    "bookId": 164,
+    "expectIds": [1268, 18857, 103],
+    "note": "20 000 льё под водой (Верн) → другие романы Верна"
+  },
+  {
+    "type": "similar",
+    "bookId": 46,
+    "expectIds": [98, 1400, 730, 766],
+    "note": "Рождественская песнь (Диккенс) → другие романы Диккенса"
+  },
+  {
+    "type": "similar",
+    "bookId": 1756,
+    "expectIds": [13415, 13416],
+    "note": "Дядя Ваня (Чехов) → другие книги Чехова"
+  },
+  {
+    "type": "query",
+    "query": "роман о любви и ревности",
+    "expectIds": [1399, 1342]
+  },
+  {
+    "type": "query",
+    "query": "детектив в Лондоне, сыщик",
+    "expectIds": [1661, 2852, 244]
+  },
+  {
+    "type": "query",
+    "query": "война, Наполеон, Бородино",
+    "expectIds": [2600]
+  },
+  {
+    "type": "query",
+    "query": "путешествие под водой, капитан Немо, подводная лодка",
+    "expectIds": [164, 1268]
+  },
+  {
+    "type": "query",
+    "query": "science and society, philosophy of the state",
+    "expectIds": [150, 205]
+  },
+  {
+    "type": "query",
+    "query": "gothic horror novel about a vampire",
+    "expectIds": [345, 84]
+  },
+  {
+    "type": "query",
+    "query": "приключения на острове, пираты и сокровища",
+    "expectIds": [120, 1268]
+  },
+  {
+    "type": "query",
+    "query": "fairy tales for children",
+    "expectIds": [2591, 1597, 55]
+  },
+  {
+    "type": "query",
+    "query": "учёный создаёт живое существо, ответственность и ужас",
+    "expectIds": [84, 5230]
+  },
+  {
+    "type": "query",
+    "query": "sisters growing up, family novel",
+    "expectIds": [514, 45]
+  }
+]

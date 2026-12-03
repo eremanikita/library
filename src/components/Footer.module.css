@@ -1,0 +1,45 @@
+.footer {
+  margin-top: 64px;
+  border-top: 1px solid var(--border);
+  background: var(--bg-sunken);
+  padding-block: 28px 32px;
+}
+
+.inner {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.about,
+.sources {
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--text-muted);
+  max-width: 720px;
+  margin: 0;
+}
+
+.name {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  color: var(--text);
+}
+
+.sources a {
+  color: var(--accent);
+}
+
+.links {
+  display: flex;
+  gap: 18px;
+  font-size: 13.5px;
+}
+
+.links a {
+  color: var(--text-muted);
+}
+
+.links a:hover {
+  color: var(--accent);
+}

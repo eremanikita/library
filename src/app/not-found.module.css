@@ -1,0 +1,32 @@
+.wrap {
+  padding: 80px 20px 60px;
+  max-width: 520px;
+  margin-inline: auto;
+  text-align: center;
+}
+
+.code {
+  font-family: var(--font-serif);
+  font-size: 88px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--accent-soft);
+  -webkit-text-stroke: 1.5px var(--accent-border);
+  margin-bottom: 10px;
+}
+
+.title {
+  font-size: 28px;
+}
+
+.text {
+  color: var(--text-muted);
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-top: 24px;
+  flex-wrap: wrap;
+}

@@ -1,0 +1,149 @@
+.page {
+  padding-top: 28px;
+  padding-bottom: 56px;
+}
+
+.breadcrumb {
+  margin-bottom: 20px;
+  font-size: 14.5px;
+}
+
+.breadcrumb a {
+  color: var(--text-muted);
+}
+
+.breadcrumb a:hover {
+  color: var(--accent);
+}
+
+/* --- Шапка книги --- */
+
+.header {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.coverColumn {
+  width: 100%;
+  max-width: 240px;
+  margin-inline: auto;
+}
+
+.infoColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+}
+
+.title {
+  font-size: clamp(26px, 4.5vw, 36px);
+  margin: 0 0 4px;
+}
+
+.authors {
+  font-size: 16.5px;
+  font-family: var(--font-serif);
+  color: var(--text-muted);
+  margin: 0;
+}
+
+/* --- Метаданные --- */
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0;
+  margin: 6px 0 0;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--bg-elev);
+  overflow: hidden;
+}
+
+.metaItem {
+  flex: 1 1 140px;
+  padding: 10px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  border-right: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  margin: 0 0 -1px 0;
+}
+
+.metaItem dt {
+  font-size: 11.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-faint);
+}
+
+.metaItem dd {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.genres {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+/* --- Аннотация --- */
+
+.annotation {
+  margin-top: 40px;
+  padding: 26px 30px;
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+}
+
+.annotationTitle {
+  font-size: 21px;
+  margin-bottom: 12px;
+}
+
+.annotationText {
+  font-family: var(--font-reader);
+  font-size: 17px;
+  line-height: 1.7;
+  color: var(--text);
+  max-width: 72ch;
+}
+
+.annotationText p {
+  margin: 0 0 1em;
+}
+
+.annotationText p:last-child {
+  margin-bottom: 0;
+}
+
+@media (min-width: 640px) {
+  .header {
+    grid-template-columns: 220px 1fr;
+    gap: 36px;
+  }
+
+  .coverColumn {
+    max-width: 220px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .header {
+    grid-template-columns: 260px 1fr;
+  }
+
+  .coverColumn {
+    max-width: 260px;
+  }
+}

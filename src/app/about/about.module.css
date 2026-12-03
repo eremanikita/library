@@ -1,0 +1,104 @@
+.page {
+  padding-top: 40px;
+  padding-bottom: 64px;
+  max-width: 780px;
+}
+
+.header {
+  margin-bottom: 32px;
+}
+
+.title {
+  font-size: clamp(30px, 5vw, 40px);
+  margin-bottom: 14px;
+}
+
+.lead {
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--text-muted);
+}
+
+/* --- Статистика --- */
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-bottom: 44px;
+}
+
+.statCard {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 18px 20px;
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+}
+
+.statValue {
+  font-family: var(--font-serif);
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.2;
+}
+
+.statLabel {
+  font-size: 12.5px;
+  color: var(--text-faint);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+@media (min-width: 640px) {
+  .stats {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
+
+/* --- Секции --- */
+
+.section {
+  margin-bottom: 40px;
+}
+
+.sectionTitle {
+  font-size: 23px;
+  margin-bottom: 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+}
+
+.section p {
+  font-size: 15.5px;
+  line-height: 1.7;
+  color: var(--text);
+}
+
+.list {
+  margin: 0;
+  padding-left: 22px;
+  font-size: 15.5px;
+  line-height: 1.75;
+}
+
+.list li {
+  margin-bottom: 8px;
+}
+
+.techList {
+  margin: 0;
+  padding-left: 22px;
+  font-size: 15.5px;
+  line-height: 1.75;
+}
+
+.techList li {
+  margin-bottom: 12px;
+}
