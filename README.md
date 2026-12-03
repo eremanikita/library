@@ -84,6 +84,9 @@ Python-колёса локально — образ ИИ соберётся из
 volume `hf-cache`), `web` (Next.js standalone, non-root) и `nginx`
 (reverse proxy, кэш обложек и статики). Сайт откроется на **http://localhost:8080**.
 
+**Публичный сервер с доменом и HTTPS** — отдельный стек `docker-compose.prod.yml`
+и пошаговый гайд: [deploy/домен-и-HTTPS.md](deploy/домен-и-HTTPS.md).
+
 ## Архитектура
 
 ```
