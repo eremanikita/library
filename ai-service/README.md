@@ -64,6 +64,22 @@ curl -s -X POST http://127.0.0.1:8001/embed \
 Переменная `EMBEDDINGS_URL` (клиентская, `http://127.0.0.1:8001`) — читает
 бэкенд Next.js и скрипты `reindex.mjs`/`run-eval.mjs`, не этот сервис.
 
+## Запуск в Docker
+
+`docker compose build ai` (сборка описана в `Dockerfile` рядом). Если сеть до
+`download.pytorch.org`/`pypi.org` медленная (например, удалённый docker-демон),
+предварительно скачайте колёса локально — сборка поставит их оффлайн:
+
+```bash
+bash scripts/download-wheels.sh     # → ai-service/wheels/ (~300 МБ, не в git)
+docker compose build ai             # ставит из wheels/, если они есть
+```
+
+При первом старте контейнера модель скачается с huggingface.co в volume
+`hf-cache` (~470 МБ). Если и до huggingface.co сеть медленная — кэш можно
+перенести в volume любым способом (например, собрать одноразовый образ с
+файлами `HF_HOME` и скопировать их в volume).
+
 ## Замеры производительности (CPU, 1 воркер)
 
 Замерено 03.12.2026 на этой машине (Python 3.10, torch 2.14.1+cpu):

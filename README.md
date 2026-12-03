@@ -73,6 +73,10 @@ npm run build && deploy/run-prod.sh
 docker compose up --build
 ```
 
+На медленной сети (или с удалённым docker-демоном) сначала предскачайте
+Python-колёса локально — образ ИИ соберётся из них оффлайн:
+`bash scripts/download-wheels.sh`.
+
 Поднимаются три контейнера: `ai` (FastAPI + sentence-transformers, модель в
 volume `hf-cache`), `web` (Next.js standalone, non-root) и `nginx`
 (reverse proxy, кэш обложек и статики). Сайт откроется на **http://localhost:8080**.
