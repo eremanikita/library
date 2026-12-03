@@ -2,12 +2,13 @@
 /**
  * fetch-books.mjs — загрузка данных для «Читальни».
  *
- * 1. Читает data/raw/pg_catalog.csv — официальный каталог Project Gutenberg
- *    (https://www.gutenberg.org/ebooks/offline_catalogs.html, зеркала: aleph.gutenberg.org).
+ * 1. Каталог Project Gutenberg: если data/raw/pg_catalog.csv отсутствует —
+ *    скачивает его сам, перебирая зеркала (aleph, pglaf, gutenberg.org).
  * 2. Отбирает книги: все русскоязычные книги каталога + курируемый список
  *    англоязычной классики (в том числе переводы русской классики).
- * 3. Скачивает полные тексты (UTF-8 plain text) и обложки с зеркала
- *    aleph.gutenberg.org с паузами между запросами (политика PG для роботов).
+ * 3. Скачивает полные тексты (UTF-8 plain text) и обложки с зеркал
+ *    Project Gutenberg с паузами между запросами (политика PG для роботов);
+ *    при сбое зеркала переключается на следующее.
  * 4. Пишет: data/books.json, data/texts/<id>.txt, public/covers/<id>.jpg.
  *
  * Запуск: npm run fetch-data
@@ -16,6 +17,7 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
+import zlib from 'node:zlib';
 import { setTimeout as sleep } from 'node:timers/promises';
 
 // Зеркало aleph.gutenberg.org отдаёт TLS-сертификат, не покрывающий это имя хоста
@@ -31,7 +33,16 @@ const TEXTS = path.join(DATA, 'texts');
 const COVERS = path.join(ROOT, 'public', 'covers');
 
 const CATALOG = path.join(RAW, 'pg_catalog.csv');
-const MIRROR = process.env.PG_MIRROR || 'https://aleph.gutenberg.org';
+// Зеркала Project Gutenberg: каталог и файлы книг. Порядок = приоритет;
+// PG_MIRROR (env) ставит своё зеркало первым. При сбое скрипт переходит
+// к следующему и «прилипает» к рабочему до конца прогона.
+const MIRRORS = [
+  process.env.PG_MIRROR,
+  'https://aleph.gutenberg.org',
+  'https://gutenberg.pglaf.org',
+  'https://www.gutenberg.org',
+].filter((m, i, a) => m && a.indexOf(m) === i);
+let mirrorIdx = 0;
 const MAX_TEXT_BYTES = 5 * 1024 * 1024; // книги длиннее 5 МБ не берём
 const DELAY_MS = 800; // пауза между запросами к зеркалу
 
@@ -263,28 +274,59 @@ function selectBooks(catalog) {
   }).sort((a, b) => a.id - b.id);
 }
 
-/* ---------- скачивание с зеркала ---------- */
+/* ---------- скачивание с зеркал ---------- */
 
-async function fetchUrl(url, { retries = 3, timeoutMs = 120000 } = {}) {
-  for (let attempt = 1; attempt <= retries; attempt++) {
-    const ctrl = new AbortController();
-    const timer = setTimeout(() => ctrl.abort(), timeoutMs);
-    try {
-      const res = await fetch(url, {
-        signal: ctrl.signal,
-        headers: { 'User-Agent': 'Chitalnya/1.0 (course project; contact: student)' },
-      });
-      if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      const buf = Buffer.from(await res.arrayBuffer());
-      return buf;
-    } catch (e) {
-      if (attempt === retries) throw e;
-      await sleep(1500 * attempt);
-    } finally {
-      clearTimeout(timer);
+async function fetchUrl(url, { timeoutMs = 120000 } = {}) {
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), timeoutMs);
+  try {
+    const res = await fetch(url, {
+      signal: ctrl.signal,
+      headers: { 'User-Agent': 'Chitalnya/1.0 (course project; contact: student)' },
+    });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const buf = Buffer.from(await res.arrayBuffer());
+    return buf;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+/** Скачивает relativePath, перебирая зеркала с «прилипанием» к рабочему. */
+async function fetchFromMirrors(relativePath, { timeoutMs = 120000, retries = 2 } = {}) {
+  let lastErr;
+  for (let m = 0; m < MIRRORS.length; m++) {
+    const idx = (mirrorIdx + m) % MIRRORS.length;
+    const url = `${MIRRORS[idx]}${relativePath}`;
+    for (let attempt = 1; attempt <= retries; attempt++) {
+      try {
+        const buf = await fetchUrl(url, { timeoutMs });
+        if (mirrorIdx !== idx) {
+          console.log(`  (переключаюсь на зеркало ${MIRRORS[idx]})`);
+          mirrorIdx = idx;
+        }
+        return buf;
+      } catch (e) {
+        lastErr = new Error(`${url}: ${e.message}`);
+        if (attempt < retries) await sleep(1200 * attempt);
+      }
     }
   }
-  return null;
+  throw lastErr ?? new Error('нет доступных зеркал Project Gutenberg');
+}
+
+/** Каталог: скачивает и распаковывает pg_catalog.csv.gz, если его нет. */
+async function ensureCatalog() {
+  if (fs.existsSync(CATALOG) && fs.statSync(CATALOG).size > 1_000_000) return;
+  fs.mkdirSync(RAW, { recursive: true });
+  console.log('Каталог pg_catalog.csv не найден — скачиваю (зеркала: ' + MIRRORS.join(', ') + ')…');
+  const buf = await fetchFromMirrors('/cache/epub/feeds/pg_catalog.csv.gz', { timeoutMs: 300000, retries: 1 });
+  const csv = zlib.gunzipSync(buf);
+  if (csv.length < 1_000_000 || !csv.toString('utf-8', 0, 500).includes('Text#')) {
+    throw new Error(`каталог подозрительно мал (${csv.length} б) — зеркало отдало не то`);
+  }
+  fs.writeFileSync(CATALOG, csv);
+  console.log(`Каталог скачан: ${(csv.length / 1024 / 1024).toFixed(1)} МБ.`);
 }
 
 async function downloadBook(book) {
@@ -294,9 +336,8 @@ async function downloadBook(book) {
   if (fs.existsSync(textPath) && fs.statSync(textPath).size > 1000) {
     book.charCount = fs.statSync(textPath).size;
   } else {
-    const url = `${MIRROR}/cache/epub/${book.id}/pg${book.id}.txt`;
     try {
-      const buf = await fetchUrl(url);
+      const buf = await fetchFromMirrors(`/cache/epub/${book.id}/pg${book.id}.txt`);
       if (buf.length < 2000) throw new Error(`текст подозрительно мал (${buf.length} б)`);
       if (buf.length > MAX_TEXT_BYTES) throw new Error(`текст больше лимита (${buf.length} б)`);
       fs.writeFileSync(textPath, buf);
@@ -309,8 +350,7 @@ async function downloadBook(book) {
   }
   if (!fs.existsSync(coverPath)) {
     try {
-      const curl = `${MIRROR}/cache/epub/${book.id}/pg${book.id}.cover.medium.jpg`;
-      const buf = await fetchUrl(curl, { timeoutMs: 60000 });
+      const buf = await fetchFromMirrors(`/cache/epub/${book.id}/pg${book.id}.cover.medium.jpg`, { timeoutMs: 60000 });
       if (buf.length > 2000) fs.writeFileSync(coverPath, buf);
     } catch {
       book.coverUrl = null; // обложка опциональна
@@ -324,11 +364,7 @@ async function downloadBook(book) {
 /* ---------- main ---------- */
 
 async function main() {
-  if (!fs.existsSync(CATALOG)) {
-    console.error('Нет data/raw/pg_catalog.csv. Скачайте каталог Project Gutenberg:');
-    console.error('  curl -k -o data/raw/pg_catalog.csv.gz https://aleph.gutenberg.org/cache/epub/feeds/pg_catalog.csv.gz && gunzip data/raw/pg_catalog.csv.gz');
-    process.exit(1);
-  }
+  await ensureCatalog();
   console.log('Читаю каталог Project Gutenberg…');
   const catalog = loadCatalog();
   console.log(`Каталог: ${catalog.length} записей.`);

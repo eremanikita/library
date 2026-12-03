@@ -41,10 +41,8 @@
 npm install                # или: corepack enable && pnpm install --frozen-lockfile
 
 # 1. Данные: каталог Project Gutenberg → тексты, обложки, SQLite
-curl -k -o data/raw/pg_catalog.csv.gz \
-  https://aleph.gutenberg.org/cache/epub/feeds/pg_catalog.csv.gz \
-  && gunzip data/raw/pg_catalog.csv.gz    # разово: официальный каталог PG
-npm run fetch-data         # → data/books.json, data/texts/, public/covers/
+npm run fetch-data         # каталог скачает сам (зеркала: aleph → pglaf → gutenberg.org)
+                           # → data/books.json, data/texts/, public/covers/
 npm run seed               # → data/library.db (85 книг)
 
 # 2. (опционально) ИИ: отдельный сервис эмбеддингов
