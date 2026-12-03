@@ -9,6 +9,7 @@ import './globals.css';
 
 export const metadata: Metadata = {
   applicationName: 'Читальня',
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3000'),
   title: {
     default: 'Читальня — библиотека общественного достояния',
     template: '%s — Читальня',

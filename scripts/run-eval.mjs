@@ -229,8 +229,9 @@ const missingWarn = results.some(r => r.expectedMissing.length)
   ? `\n> ⚠ В некоторых кейсах перечислены книги, которых нет в БД: ${[...new Set(results.flatMap(r => r.expectedMissing))].join(', ')}\n`
   : '';
 
-const similarTable = similarRows.map((r, i) => `| ${i + 1} | similar | «${shortTitle(r.book.title)}» (${r.case.bookId}) | ${expectLine(r)} | ${topLine(r.top)} | ${r.hit ? '✅' : '❌'} | ${r.rr.toFixed(2)} | ${fmt(r.precision5)} |`).join('\n');
-const queryTable = queryRows.map((r, i) => `| ${i + 1} | query | «${r.case.query}» | ${expectLine(r)} | ${topLine(r.top)} | ${r.hit ? '✅' : '❌'} | ${r.rr.toFixed(2)} | ${fmt(r.precision5)} |`).join('\n');
+const noteOf = r => (r.case.note ? ` <br><small>${r.case.note}</small>` : '');
+const similarTable = similarRows.map((r, i) => `| ${i + 1} | similar | «${shortTitle(r.book.title)}» (${r.case.bookId})${noteOf(r)} | ${expectLine(r)} | ${topLine(r.top)} | ${r.hit ? '✅' : '❌'} | ${r.rr.toFixed(2)} | ${fmt(r.precision5)} |`).join('\n');
+const queryTable = queryRows.map((r, i) => `| ${i + 1} | query | «${r.case.query}»${noteOf(r)} | ${expectLine(r)} | ${topLine(r.top)} | ${r.hit ? '✅' : '❌'} | ${r.rr.toFixed(2)} | ${fmt(r.precision5)} |`).join('\n');
 
 let degradation = '';
 if (fs.existsSync(DEGRADATION_PATH)) {

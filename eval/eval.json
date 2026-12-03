@@ -56,51 +56,61 @@
   {
     "type": "query",
     "query": "роман о любви и ревности",
-    "expectIds": [1399, 1342]
+    "expectIds": [1399, 1342],
+    "note": "кросс-язык: ru-запрос → en-книги о любви"
   },
   {
     "type": "query",
     "query": "детектив в Лондоне, сыщик",
-    "expectIds": [1661, 2852, 244]
+    "expectIds": [1661, 2852, 244],
+    "note": "кросс-язык: ru-запрос → детективы о Холмсе"
   },
   {
     "type": "query",
     "query": "война, Наполеон, Бородино",
-    "expectIds": [2600]
+    "expectIds": [2600],
+    "note": "тематический: ru-запрос → исторический роман"
   },
   {
     "type": "query",
     "query": "путешествие под водой, капитан Немо, подводная лодка",
-    "expectIds": [164, 1268]
+    "expectIds": [164, 1268],
+    "note": "тематический: ru-запрос → Верн"
   },
   {
     "type": "query",
     "query": "science and society, philosophy of the state",
-    "expectIds": [150, 205]
+    "expectIds": [150, 205],
+    "note": "тематический: en-запрос → философия"
   },
   {
     "type": "query",
     "query": "gothic horror novel about a vampire",
-    "expectIds": [345, 84]
+    "expectIds": [345, 84],
+    "note": "жанровый: готика/ужасы"
   },
   {
     "type": "query",
     "query": "приключения на острове, пираты и сокровища",
-    "expectIds": [120, 1268]
+    "expectIds": [120, 1268],
+    "note": "жанровый: приключения"
   },
   {
     "type": "query",
     "query": "fairy tales for children",
-    "expectIds": [2591, 1597, 55]
+    "expectIds": [2591, 1597, 55],
+    "note": "жанровый: детские сказки"
   },
   {
     "type": "query",
     "query": "учёный создаёт живое существо, ответственность и ужас",
-    "expectIds": [84, 5230]
+    "expectIds": [84, 5230],
+    "note": "сюжетный пересказ без названий"
   },
   {
     "type": "query",
     "query": "sisters growing up, family novel",
-    "expectIds": [514, 45]
+    "expectIds": [514, 45],
+    "note": "тематический: семейный роман"
   }
 ]

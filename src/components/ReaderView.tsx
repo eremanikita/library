@@ -57,6 +57,8 @@ export default function ReaderView({ bookId, fromStart = false }: ReaderViewProp
   const [showToolbar, setShowToolbar] = useState(true);
 
   const syncTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  /** страница, ожидающая синхронизации (для сброса при закрытии таба) */
+  const pendingSync = useRef<number | null>(null);
   const lastScrollY = useRef(0);
 
   /* ---------- Настройки из localStorage ---------- */
@@ -126,14 +128,42 @@ export default function ReaderView({ bookId, fromStart = false }: ReaderViewProp
   const scheduleSync = useCallback(
     (target: number) => {
       if (syncTimer.current) clearTimeout(syncTimer.current);
+      pendingSync.current = target;
       syncTimer.current = setTimeout(() => {
-        syncProgress(bookId, target).catch(() => {
-          /* сервер недоступен — позиция останется в localStorage */
-        });
+        syncProgress(bookId, target)
+          .catch(() => {
+            /* сервер недоступен — позиция останется в localStorage */
+          })
+          .finally(() => {
+            pendingSync.current = null;
+          });
       }, SYNC_DEBOUNCE_MS);
     },
     [bookId],
   );
+
+  /* ---------- Сброс позиции при закрытии/скрытии таба ----------
+   * Если пользователь ушёл раньше, чем сработал debounce, —
+   * отправляем PUT с keepalive, чтобы позиция не потерялась. */
+  useEffect(() => {
+    const flush = () => {
+      const target = pendingSync.current;
+      if (target == null) return;
+      void fetch('/api/reading-progress', {
+        method: 'PUT',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ bookId, page: target }),
+        keepalive: true,
+      }).catch(() => {
+        /* позиция сохранена в localStorage — синхронизируется позже */
+      });
+    };
+    window.addEventListener('pagehide', flush);
+    return () => {
+      window.removeEventListener('pagehide', flush);
+      flush();
+    };
+  }, [bookId]);
 
   /* ---------- Смена страницы ---------- */
   const goToPage = useCallback(
