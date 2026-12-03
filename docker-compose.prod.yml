@@ -1,0 +1,56 @@
+# Публичный запуск «Читальни» на сервере с доменом и HTTPS.
+# Полный стек (не оверрайд): ai + web + nginx(80/443) + certbot.
+# Пошаговая инструкция — deploy/домен-и-HTTPS.md.
+#
+# Запуск: docker compose -f docker-compose.prod.yml up -d
+# Первое получение сертификата: см. «3. Сертификат» в гайде.
+services:
+  ai:
+    build: ./ai-service
+    restart: unless-stopped
+    volumes:
+      - hf-cache:/models/hf
+    environment:
+      - EMBEDDINGS_MODEL=intfloat/multilingual-e5-small
+    expose:
+      - "8001"            # наружу не публикуем — только внутри стека
+
+  web:
+    build: .
+    restart: unless-stopped
+    depends_on:
+      - ai
+    environment:
+      - EMBEDDINGS_PROVIDER=http
+      - EMBEDDINGS_URL=http://ai:8001
+      - RATE_LIMIT_AI_PER_MIN=30
+    expose:
+      - "3000"            # наружу только через nginx
+
+  nginx:
+    build: ./deploy/nginx
+    restart: unless-stopped
+    depends_on:
+      - web
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      # прод-конфиг с 443/TLS поверх образа (на обычном сервере bind-маунт ок):
+      - ./deploy/nginx/prod.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./deploy/certbot/conf:/etc/letsencrypt:ro
+      - ./deploy/certbot/www:/var/www/certbot:ro
+
+  # продление сертификатов каждые 12 ч (renew срабатывает раз в ~60 дней)
+  certbot:
+    image: certbot/certbot
+    restart: unless-stopped
+    volumes:
+      - ./deploy/certbot/conf:/etc/letsencrypt
+      - ./deploy/certbot/www:/var/www/certbot
+    entrypoint: >
+      /bin/sh -c 'trap exit TERM;
+      while :; do certbot renew --quiet; sleep 12h & wait $${!}; done;'
+
+volumes:
+  hf-cache:
