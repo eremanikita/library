@@ -37,9 +37,13 @@
 (только для ИИ-сервиса), ~1 ГБ памяти под модель.
 
 ```bash
-# 0. Установка зависимостей
-corepack enable && pnpm install --frozen-lockfile   # рекомендуемый путь (локфайл)
-# или: npm install       # сработает: .npmrc в репо ведёт на registry.npmjs.org
+# 0. Установка зависимостей (Node.js 22+ обязателен — нужен встроенный node:sqlite)
+npm install -g pnpm@12.18.0 && pnpm install --frozen-lockfile   # по локфайлу, быстро
+# или: npm install     # дольше: разрешает дерево без package-lock
+# Про registry: .npmrc в репо нет намеренно — в корп. сетях со своим npm-прокси
+# используется ваш глобальный (npm config get registry), на чистых сетях
+# дефолтный registry.npmjs.org. Corepack не читает .npmrc и может падать на
+# TLS-прокси — поэтому pnpm проще поставить через npm.
 
 # 1. Данные: каталог Project Gutenberg → тексты, обложки, SQLite
 npm run fetch-data         # каталог скачает сам (зеркала: aleph → pglaf → gutenberg.org)
