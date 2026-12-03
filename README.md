@@ -38,7 +38,8 @@
 
 ```bash
 # 0. Установка зависимостей
-npm install                # или: corepack enable && pnpm install --frozen-lockfile
+corepack enable && pnpm install --frozen-lockfile   # рекомендуемый путь (локфайл)
+# или: npm install       # сработает: .npmrc в репо ведёт на registry.npmjs.org
 
 # 1. Данные: каталог Project Gutenberg → тексты, обложки, SQLite
 npm run fetch-data         # каталог скачает сам (зеркала: aleph → pglaf → gutenberg.org)

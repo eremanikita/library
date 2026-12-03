@@ -22,5 +22,4 @@ data/raw/
 ai-service/.venv/
 __pycache__/
 *.pyc
-.npmrc
 ai-service/wheels/*.whl
