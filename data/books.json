@@ -1,0 +1,3071 @@
+[
+ {
+  "id": 11,
+  "title": "Alice's Adventures in Wonderland",
+  "authors": [
+   {
+    "name": "Carroll, Lewis",
+    "birth": 1832,
+    "death": 1898
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Fantasy fiction",
+   "Children's stories",
+   "Imaginary places -- Juvenile fiction",
+   "Alice (Fictitious character from Carroll) -- Juvenile fiction"
+  ],
+  "bookshelves": [
+   "Children's Literature",
+   "Category: Children & Young Adult Reading",
+   "Category: Novels",
+   "Category: Classics of Literature",
+   "Category: British Literature"
+  ],
+  "lcc": [
+   "PR",
+   "PZ"
+  ],
+  "issued": "2008-06-27",
+  "downloads": 0,
+  "reason": "curated: alice's adventures in wonderland",
+  "charCount": 174311,
+  "coverUrl": "/covers/11.jpg"
+ },
+ {
+  "id": 12,
+  "title": "Through the Looking-Glass",
+  "authors": [
+   {
+    "name": "Carroll, Lewis",
+    "birth": 1832,
+    "death": 1898
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Fantasy fiction",
+   "Children's stories",
+   "Imaginary places -- Juvenile fiction",
+   "Alice (Fictitious character from Carroll) -- Juvenile fiction"
+  ],
+  "bookshelves": [
+   "Children's Literature",
+   "Best Books Ever Listings",
+   "Category: Children & Young Adult Reading",
+   "Category: Novels",
+   "Category: British Literature"
+  ],
+  "lcc": [
+   "PR",
+   "PZ"
+  ],
+  "issued": "2008-06-25",
+  "downloads": 0,
+  "reason": "curated: through the looking glass",
+  "charCount": 196534,
+  "coverUrl": "/covers/12.jpg"
+ },
+ {
+  "id": 15,
+  "title": "Moby-Dick; or, The Whale",
+  "authors": [
+   {
+    "name": "Melville, Herman",
+    "birth": 1819,
+    "death": 1891
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Whaling -- Fiction",
+   "Sea stories",
+   "Psychological fiction",
+   "Ship captains -- Fiction",
+   "Adventure stories",
+   "Mentally ill -- Fiction",
+   "Ahab, Captain (Fictitious character) -- Fiction",
+   "Whales -- Fiction",
+   "Whaling ships -- Fiction"
+  ],
+  "bookshelves": [
+   "Adventure",
+   "Best Books Ever Listings",
+   "Category: Adventure",
+   "Category: Novels",
+   "Category: Classics of Literature",
+   "Category: American Literature"
+  ],
+  "lcc": [
+   "PS"
+  ],
+  "issued": "1991-05-01",
+  "downloads": 0,
+  "reason": "curated: moby dick",
+  "charCount": 1296752,
+  "coverUrl": "/covers/15.jpg"
+ },
+ {
+  "id": 16,
+  "title": "Peter Pan",
+  "authors": [
+   {
+    "name": "Barrie, J. M. (James Matthew)",
+    "birth": 1860,
+    "death": 1937
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Fantasy literature",
+   "Peter Pan (Fictitious character) -- Fiction",
+   "Never-Never Land (Imaginary place) -- Fiction",
+   "Pirates -- Fiction",
+   "Fairies -- Fiction"
+  ],
+  "bookshelves": [
+   "Children's Literature",
+   "Movie Books",
+   "Category: Children & Young Adult Reading",
+   "Category: Adventure",
+   "Category: Novels",
+   "Category: Classics of Literature",
+   "Category: British Literature"
+  ],
+  "lcc": [
+   "PR",
+   "PZ"
+  ],
+  "issued": "2008-06-25",
+  "downloads": 0,
+  "reason": "curated: peter pan",
+  "charCount": 288769,
+  "coverUrl": "/covers/16.jpg"
+ },
+ {
+  "id": 33,
+  "title": "The Scarlet Letter",
+  "authors": [
+   {
+    "name": "Hawthorne, Nathaniel",
+    "birth": 1804,
+    "death": 1864
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Adultery -- Fiction",
+   "Historical fiction",
+   "Revenge -- Fiction",
+   "Psychological fiction",
+   "Married women -- Fiction",
+   "Clergy -- Fiction",
+   "Triangles (Interpersonal relations) -- Fiction",
+   "Illegitimate children -- Fiction",
+   "Women immigrants -- Fiction",
+   "Puritans -- Fiction",
+   "Boston (Mass.) -- History -- Colonial period, ca. 1600-1775 -- Fiction"
+  ],
+  "bookshelves": [
+   "Harvard Classics",
+   "Movie Books",
+   "Category: Novels",
+   "Category: Classics of Literature",
+   "Category: American Literature"
+  ],
+  "lcc": [
+   "PS"
+  ],
+  "issued": "1992-06-01",
+  "downloads": 0,
+  "reason": "curated: the scarlet letter",
+  "charCount": 513732,
+  "coverUrl": "/covers/33.jpg"
+ },
+ {
+  "id": 35,
+  "title": "The Time Machine",
+  "authors": [
+   {
+    "name": "Wells, H. G. (Herbert George)",
+    "birth": 1866,
+    "death": 1946
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Science fiction",
+   "Time travel -- Fiction",
+   "Dystopias -- Fiction"
+  ],
+  "bookshelves": [
+   "Science Fiction",
+   "Movie Books",
+   "Category: Science-Fiction & Fantasy",
+   "Category: Novels",
+   "Category: British Literature"
+  ],
+  "lcc": [
+   "PR"
+  ],
+  "issued": "2004-10-02",
+  "downloads": 0,
+  "reason": "curated: the time machine",
+  "charCount": 204384,
+  "coverUrl": "/covers/35.jpg"
+ },
+ {
+  "id": 36,
+  "title": "The war of the worlds",
+  "authors": [
+   {
+    "name": "Wells, H. G. (Herbert George)",
+    "birth": 1866,
+    "death": 1946
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Science fiction",
+   "War stories",
+   "Martians -- Fiction",
+   "Mars (Planet) -- Fiction",
+   "Space warfare -- Fiction",
+   "Imaginary wars and battles -- Fiction",
+   "Life on other planets -- Fiction"
+  ],
+  "bookshelves": [
+   "Science Fiction",
+   "Movie Books",
+   "Category: Science-Fiction & Fantasy",
+   "Category: Novels",
+   "Category: Classics of Literature",
+   "Category: British Literature"
+  ],
+  "lcc": [
+   "PR"
+  ],
+  "issued": "2004-10-01",
+  "downloads": 0,
+  "reason": "curated: the war of the worlds",
+  "charCount": 366624,
+  "coverUrl": "/covers/36.jpg"
+ },
+ {
+  "id": 42,
+  "title": "The strange case of Dr. Jekyll and Mr. Hyde",
+  "authors": [
+   {
+    "name": "Stevenson, Robert Louis",
+    "birth": 1850,
+    "death": 1894
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Science fiction",
+   "Horror tales",
+   "London (England) -- Fiction",
+   "Physicians -- Fiction",
+   "Psychological fiction",
+   "Self-experimentation in medicine -- Fiction",
+   "Multiple personality -- Fiction"
+  ],
+  "bookshelves": [
+   "Precursors of Science Fiction",
+   "Horror",
+   "Gothic Fiction",
+   "Movie Books",
+   "Category: Crime, Thrillers and Mystery",
+   "Category: Novels",
+   "Category: Classics of Literature",
+   "Category: British Literature"
+  ],
+  "lcc": [
+   "PR"
+  ],
+  "issued": "1992-10-01",
+  "downloads": 0,
+  "reason": "curated: dr jekyll and mr hyde",
+  "charCount": 163950,
+  "coverUrl": "/covers/42.jpg"
+ },
+ {
+  "id": 45,
+  "title": "Anne of Green Gables",
+  "authors": [
+   {
+    "name": "Montgomery, L. M. (Lucy Maud)",
+    "birth": 1874,
+    "death": 1942
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Orphans -- Fiction",
+   "Islands -- Fiction",
+   "Friendship -- Fiction",
+   "Bildungsromans",
+   "Girls -- Fiction",
+   "Country life -- Prince Edward Island -- Fiction",
+   "Prince Edward Island -- History -- 20th century -- Fiction",
+   "Canada -- History -- 1867-1914 -- Fiction",
+   "Shirley, Anne (Fictitious character) -- Fiction"
+  ],
+  "bookshelves": [
+   "Canada",
+   "Children's Literature",
+   "Category: Children & Young Adult Reading",
+   "Category: Novels",
+   "Category: Classics of Literature"
+  ],
+  "lcc": [
+   "PZ"
+  ],
+  "issued": "2008-06-27",
+  "downloads": 0,
+  "reason": "curated: anne of green gables",
+  "charCount": 606693,
+  "coverUrl": "/covers/45.jpg"
+ },
+ {
+  "id": 46,
+  "title": "A Christmas Carol in Prose; Being a Ghost Story of Christmas",
+  "authors": [
+   {
+    "name": "Dickens, Charles",
+    "birth": 1812,
+    "death": 1870
+   },
+   {
+    "name": "Leech, John",
+    "birth": null,
+    "death": null
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Christmas stories",
+   "London (England) -- Fiction",
+   "Poor families -- Fiction",
+   "Ghost stories",
+   "Misers -- Fiction",
+   "Sick children -- Fiction",
+   "Scrooge, Ebenezer (Fictitious character) -- Fiction"
+  ],
+  "bookshelves": [
+   "Children's Literature",
+   "Christmas",
+   "Category: Novels",
+   "Category: Classics of Literature",
+   "Category: British Literature"
+  ],
+  "lcc": [
+   "PR"
+  ],
+  "issued": "2004-08-11",
+  "downloads": 0,
+  "reason": "curated: a christmas carol",
+  "charCount": 182250,
+  "coverUrl": "/covers/46.jpg"
+ },
+ {
+  "id": 55,
+  "title": "The Wonderful Wizard of Oz",
+  "authors": [
+   {
+    "name": "Baum, L. Frank (Lyman Frank)",
+    "birth": 1856,
+    "death": 1919
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Oz (Imaginary place) -- Juvenile fiction",
+   "Fantasy literature",
+   "Courage -- Juvenile fiction",
+   "Home -- Juvenile fiction",
+   "Good and evil -- Juvenile fiction",
+   "Dreams -- Juvenile fiction",
+   "Gale, Dorothy (Fictitious character) -- Juvenile fiction",
+   "Cowardly Lion (Fictitious character) -- Juvenile fiction",
+   "Cyclones -- Juvenile fiction",
+   "Scarecrow (Fictitious character from Baum) -- Juvenile fiction",
+   "Toto (Fictitious character) -- Juvenile fiction",
+   "Witches -- Juvenile fiction"
+  ],
+  "bookshelves": [
+   "Children's Literature",
+   "Fantasy",
+   "Category: Children & Young Adult Reading",
+   "Category: Science-Fiction & Fantasy",
+   "Category: Adventure",
+   "Category: American Literature"
+  ],
+  "lcc": [
+   "PZ"
+  ],
+  "issued": "1993-02-01",
+  "downloads": 0,
+  "reason": "curated: the wonderful wizard of oz",
+  "charCount": 237232,
+  "coverUrl": "/covers/55.jpg"
+ },
+ {
+  "id": 74,
+  "title": "The Adventures of Tom Sawyer, Complete",
+  "authors": [
+   {
+    "name": "Twain, Mark",
+    "birth": 1835,
+    "death": 1910
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Humorous stories",
+   "Bildungsromans",
+   "Boys -- Fiction",
+   "Male friendship -- Fiction",
+   "Adventure stories",
+   "Missouri -- Fiction",
+   "Sawyer, Tom (Fictitious character) -- Fiction",
+   "Child witnesses -- Fiction",
+   "Runaway children -- Fiction",
+   "Mississippi River Valley -- Fiction"
+  ],
+  "bookshelves": [
+   "Banned Books from Anne Haight's list",
+   "Banned Books List from the American Library Association",
+   "Category: Adventure",
+   "Category: Novels",
+   "Category: Classics of Literature",
+   "Category: American Literature"
+  ],
+  "lcc": [
+   "PS"
+  ],
+  "issued": "2004-07-01",
+  "downloads": 0,
+  "reason": "curated: the adventures of tom sawyer",
+  "charCount": 434357,
+  "coverUrl": "/covers/74.jpg"
+ },
+ {
+  "id": 76,
+  "title": "Adventures of Huckleberry Finn",
+  "authors": [
+   {
+    "name": "Twain, Mark",
+    "birth": 1835,
+    "death": 1910
+   },
+   {
+    "name": "Kemble, E. W. (Edward Windsor)",
+    "birth": null,
+    "death": null
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Humorous stories",
+   "Bildungsromans",
+   "Boys -- Fiction",
+   "Male friendship -- Fiction",
+   "Adventure stories",
+   "Missouri -- Fiction",
+   "Race relations -- Fiction",
+   "Runaway children -- Fiction",
+   "Finn, Huckleberry (Fictitious character) -- Fiction",
+   "Fugitive slaves -- Fiction",
+   "Mississippi River -- Fiction"
+  ],
+  "bookshelves": [
+   "Best Books Ever Listings",
+   "Banned Books from Anne Haight's list",
+   "Banned Books List from the American Library Association",
+   "Category: Adventure",
+   "Category: Novels",
+   "Category: Classics of Literature",
+   "Category: American Literature"
+  ],
+  "lcc": [
+   "PS"
+  ],
+  "issued": "2004-06-29",
+  "downloads": 0,
+  "reason": "curated: adventures of huckleberry finn",
+  "charCount": 622460,
+  "coverUrl": "/covers/76.jpg"
+ },
+ {
+  "id": 84,
+  "title": "Frankenstein; or, The modern Prometheus",
+  "authors": [
+   {
+    "name": "Shelley, Mary Wollstonecraft",
+    "birth": 1797,
+    "death": 1851
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Science fiction",
+   "Horror tales",
+   "Gothic fiction",
+   "Scientists -- Fiction",
+   "Monsters -- Fiction",
+   "Frankenstein, Victor (Fictitious character) -- Fiction",
+   "Frankenstein's monster (Fictitious character) -- Fiction"
+  ],
+  "bookshelves": [
+   "Precursors of Science Fiction",
+   "Gothic Fiction",
+   "Movie Books",
+   "Science Fiction by Women",
+   "Category: Science-Fiction & Fantasy",
+   "Category: Novels",
+   "Category: Classics of Literature",
+   "Category: British Literature"
+  ],
+  "lcc": [
+   "PR"
+  ],
+  "issued": "1993-10-01",
+  "downloads": 0,
+  "reason": "curated: frankenstein",
+  "charCount": 448885,
+  "coverUrl": "/covers/84.jpg"
+ },
+ {
+  "id": 98,
+  "title": "A Tale of Two Cities",
+  "authors": [
+   {
+    "name": "Dickens, Charles",
+    "birth": 1812,
+    "death": 1870
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Historical fiction",
+   "France -- History -- Revolution, 1789-1799 -- Fiction",
+   "London (England) -- History -- 18th century -- Fiction",
+   "War stories",
+   "Executions and executioners -- Fiction",
+   "French -- England -- London -- Fiction",
+   "Lookalikes -- Fiction",
+   "British -- France -- Paris -- Fiction",
+   "Paris (France) -- History -- 1789-1799 -- Fiction"
+  ],
+  "bookshelves": [
+   "Historical Fiction",
+   "Category: Historical Novels",
+   "Category: Classics of Literature",
+   "Category: British Literature"
+  ],
+  "lcc": [
+   "PR"
+  ],
+  "issued": "1994-01-01",
+  "downloads": 0,
+  "reason": "curated: a tale of two cities",
+  "charCount": 807197,
+  "coverUrl": "/covers/98.jpg"
+ },
+ {
+  "id": 103,
+  "title": "Around the World in Eighty Days",
+  "authors": [
+   {
+    "name": "Verne, Jules",
+    "birth": 1828,
+    "death": 1905
+   },
+   {
+    "name": "Towle, George M. (George Makepeace)",
+    "birth": null,
+    "death": null
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Adventure stories",
+   "Voyages around the world -- Fiction"
+  ],
+  "bookshelves": [
+   "Adventure",
+   "Best Books Ever Listings",
+   "Movie Books",
+   "Category: Adventure",
+   "Category: Novels",
+   "Category: Classics of Literature",
+   "Category: French Literature"
+  ],
+  "lcc": [
+   "PQ"
+  ],
+  "issued": "1994-01-01",
+  "downloads": 0,
+  "reason": "curated: around the world in eighty days",
+  "charCount": 403712,
+  "coverUrl": "/covers/103.jpg"
+ },
+ {
+  "id": 105,
+  "title": "Persuasion",
+  "authors": [
+   {
+    "name": "Austen, Jane",
+    "birth": 1775,
+    "death": 1817
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "England -- Social life and customs -- 19th century -- Fiction",
+   "Psychological fiction",
+   "Young women -- Fiction",
+   "Motherless families -- Fiction",
+   "Rejection (Psychology) -- Fiction",
+   "First loves -- Fiction",
+   "Dysfunctional families -- Fiction",
+   "Ship captains -- Fiction",
+   "Love stories",
+   "Regency fiction"
+  ],
+  "bookshelves": [
+   "Category: Novels",
+   "Category: British Literature"
+  ],
+  "lcc": [
+   "PR"
+  ],
+  "issued": "1994-02-01",
+  "downloads": 0,
+  "reason": "curated: persuasion",
+  "charCount": 497555,
+  "coverUrl": "/covers/105.jpg"
+ },
+ {
+  "id": 120,
+  "title": "Treasure Island",
+  "authors": [
+   {
+    "name": "Stevenson, Robert Louis",
+    "birth": 1850,
+    "death": 1894
+   },
+   {
+    "name": "Rhead, Louis",
+    "birth": null,
+    "death": null
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Sea stories",
+   "Pirates -- Fiction",
+   "Treasure troves -- Fiction",
+   "Treasure Island (Imaginary place) -- Fiction"
+  ],
+  "bookshelves": [
+   "Children's Literature",
+   "Historical Fiction",
+   "Best Books Ever Listings",
+   "Pirates, Buccaneers, Corsairs, etc.",
+   "Category: Adventure",
+   "Category: Novels",
+   "Category: Classics of Literature",
+   "Category: British Literature"
+  ],
+  "lcc": [
+   "PR",
+   "PZ"
+  ],
+  "issued": "2006-02-26",
+  "downloads": 0,
+  "reason": "curated: treasure island",
+  "charCount": 399873,
+  "coverUrl": "/covers/120.jpg"
+ },
+ {
+  "id": 150,
+  "title": "The Republic",
+  "authors": [
+   {
+    "name": "Plato, 428? BCE-348? BCE",
+    "birth": null,
+    "death": null
+   },
+   {
+    "name": "Jowett, Benjamin",
+    "birth": null,
+    "death": null
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Political science -- Early works to 1800",
+   "Utopias -- Early works to 1800",
+   "Justice -- Early works to 1800"
+  ],
+  "bookshelves": [
+   "Category: Classics of Literature",
+   "Category: Philosophy & Ethics"
+  ],
+  "lcc": [
+   "JC"
+  ],
+  "issued": "1994-07-01",
+  "downloads": 0,
+  "reason": "curated: the republic",
+  "charCount": 715543,
+  "coverUrl": "/covers/150.jpg"
+ },
+ {
+  "id": 158,
+  "title": "Emma",
+  "authors": [
+   {
+    "name": "Austen, Jane",
+    "birth": 1775,
+    "death": 1817
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Humorous stories",
+   "England -- Fiction",
+   "Young women -- Fiction",
+   "Love stories",
+   "Fathers and daughters -- Fiction",
+   "Bildungsromans",
+   "Mate selection -- Fiction",
+   "Female friendship -- Fiction"
+  ],
+  "bookshelves": [
+   "Category: Novels",
+   "Category: British Literature"
+  ],
+  "lcc": [
+   "PR"
+  ],
+  "issued": "1994-08-01",
+  "downloads": 0,
+  "reason": "curated: emma",
+  "charCount": 933709,
+  "coverUrl": "/covers/158.jpg"
+ },
+ {
+  "id": 160,
+  "title": "The Awakening, and Selected Short Stories",
+  "authors": [
+   {
+    "name": "Chopin, Kate",
+    "birth": 1850,
+    "death": 1904
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Adultery -- Fiction",
+   "Women -- Louisiana -- New Orleans -- Social conditions -- Fiction",
+   "Self-actualization (Psychology) -- Fiction",
+   "New Orleans (La.) -- Fiction",
+   "Louisiana -- Social life and customs -- Fiction"
+  ],
+  "bookshelves": [
+   "Banned Books from Anne Haight's list",
+   "Banned Books List from the American Library Association",
+   "Category: Novels",
+   "Category: Classics of Literature",
+   "Category: American Literature"
+  ],
+  "lcc": [
+   "PS"
+  ],
+  "issued": "2006-03-11",
+  "downloads": 0,
+  "reason": "curated: the awakening",
+  "charCount": 392860,
+  "coverUrl": "/covers/160.jpg"
+ },
+ {
+  "id": 161,
+  "title": "Sense and Sensibility",
+  "authors": [
+   {
+    "name": "Austen, Jane",
+    "birth": 1775,
+    "death": 1817
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "England -- Social life and customs -- 19th century -- Fiction",
+   "Inheritance and succession -- Fiction",
+   "England -- Fiction",
+   "Young women -- Fiction",
+   "Love stories",
+   "Sisters -- Fiction",
+   "Domestic fiction",
+   "Mate selection -- Fiction",
+   "Social classes -- Fiction",
+   "Gentry -- England -- Fiction",
+   "Regency fiction"
+  ],
+  "bookshelves": [
+   "Category: Romance",
+   "Category: Novels",
+   "Category: Classics of Literature",
+   "Category: British Literature"
+  ],
+  "lcc": [
+   "PR"
+  ],
+  "issued": "1994-09-01",
+  "downloads": 0,
+  "reason": "curated: sense and sensibility",
+  "charCount": 712852,
+  "coverUrl": "/covers/161.jpg"
+ },
+ {
+  "id": 164,
+  "title": "Twenty Thousand Leagues under the Sea",
+  "authors": [
+   {
+    "name": "Verne, Jules",
+    "birth": 1828,
+    "death": 1905
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Science fiction",
+   "Submarines (Ships) -- Fiction",
+   "Sea stories",
+   "Adventure stories",
+   "Underwater exploration -- Fiction"
+  ],
+  "bookshelves": [
+   "Science Fiction",
+   "Category: Science-Fiction & Fantasy",
+   "Category: Adventure",
+   "Category: Classics of Literature",
+   "Category: French Literature"
+  ],
+  "lcc": [
+   "PQ"
+  ],
+  "issued": "1994-09-01",
+  "downloads": 0,
+  "reason": "curated: twenty thousand leagues",
+  "charCount": 638511,
+  "coverUrl": "/covers/164.jpg"
+ },
+ {
+  "id": 174,
+  "title": "The Picture of Dorian Gray",
+  "authors": [
+   {
+    "name": "Wilde, Oscar",
+    "birth": 1854,
+    "death": 1900
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Didactic fiction",
+   "Supernatural -- Fiction",
+   "Conduct of life -- Fiction",
+   "Portraits -- Fiction",
+   "Great Britain -- History -- Victoria, 1837-1901 -- Fiction",
+   "London (England) -- History -- 1800-1950 -- Fiction",
+   "Appearance (Philosophy) -- Fiction",
+   "Paranormal fiction"
+  ],
+  "bookshelves": [
+   "Gothic Fiction",
+   "Movie Books",
+   "Category: Novels",
+   "Category: Classics of Literature",
+   "Category: British Literature"
+  ],
+  "lcc": [
+   "PR"
+  ],
+  "issued": "1994-10-01",
+  "downloads": 0,
+  "reason": "curated: the picture of dorian gray",
+  "charCount": 465814,
+  "coverUrl": "/covers/174.jpg"
+ },
+ {
+  "id": 205,
+  "title": "Walden, and On The Duty Of Civil Disobedience",
+  "authors": [
+   {
+    "name": "Thoreau, Henry David",
+    "birth": 1817,
+    "death": 1862
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Civil disobedience",
+   "Authors, American -- 19th century -- Biography",
+   "Thoreau, Henry David, 1817-1862 -- Homes and haunts -- Massachusetts -- Walden Woods",
+   "Wilderness areas -- Massachusetts -- Walden Woods",
+   "Natural history -- Massachusetts -- Walden Woods",
+   "Solitude",
+   "Government, Resistance to",
+   "Walden Woods (Mass.) -- Social life and customs"
+  ],
+  "bookshelves": [
+   "Category: Essays, Letters & Speeches",
+   "Category: American Literature",
+   "Category: Philosophy & Ethics"
+  ],
+  "lcc": [
+   "PS"
+  ],
+  "issued": "1995-01-01",
+  "downloads": 0,
+  "reason": "curated: walden",
+  "charCount": 667957,
+  "coverUrl": "/covers/205.jpg"
+ },
+ {
+  "id": 209,
+  "title": "The Turn of the Screw",
+  "authors": [
+   {
+    "name": "James, Henry",
+    "birth": 1843,
+    "death": 1916
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "England -- Fiction",
+   "Psychological fiction",
+   "Governesses -- Fiction",
+   "Ghost stories",
+   "Children -- Fiction"
+  ],
+  "bookshelves": [
+   "Opera",
+   "Best Books Ever Listings",
+   "Horror",
+   "Gothic Fiction",
+   "Category: Crime, Thrillers and Mystery",
+   "Category: Novels",
+   "Category: British Literature"
+  ],
+  "lcc": [
+   "PS"
+  ],
+  "issued": "1995-02-01",
+  "downloads": 0,
+  "reason": "curated: the turn of the screw",
+  "charCount": 259197,
+  "coverUrl": "/covers/209.jpg"
+ },
+ {
+  "id": 215,
+  "title": "The call of the wild",
+  "authors": [
+   {
+    "name": "London, Jack",
+    "birth": 1876,
+    "death": 1916
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Dogs -- Fiction",
+   "Adventure stories",
+   "Nature stories",
+   "Klondike River Valley (Yukon) -- Fiction",
+   "Sled dogs -- Fiction",
+   "Pet theft -- Fiction",
+   "Feral dogs -- Fiction",
+   "Animal welfare -- Fiction"
+  ],
+  "bookshelves": [
+   "Animals-Domestic",
+   "Adventure",
+   "Best Books Ever Listings",
+   "Movie Books",
+   "Banned Books from Anne Haight's list",
+   "Banned Books List from the American Library Association",
+   "Category: Adventure",
+   "Category: Novels",
+   "Category: Classics of Literature",
+   "Category: American Literature"
+  ],
+  "lcc": [
+   "PS"
+  ],
+  "issued": "2008-07-02",
+  "downloads": 0,
+  "reason": "curated: the call of the wild",
+  "charCount": 199757,
+  "coverUrl": "/covers/215.jpg"
+ },
+ {
+  "id": 219,
+  "title": "Heart of Darkness",
+  "authors": [
+   {
+    "name": "Conrad, Joseph",
+    "birth": 1857,
+    "death": 1924
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Africa -- Fiction",
+   "Europeans -- Africa -- Fiction",
+   "Trading posts -- Fiction",
+   "Degeneration -- Fiction",
+   "Imperialism -- Fiction",
+   "Psychological fiction"
+  ],
+  "bookshelves": [
+   "Best Books Ever Listings",
+   "Movie Books",
+   "Category: Novels",
+   "Category: Classics of Literature",
+   "Category: British Literature"
+  ],
+  "lcc": [
+   "PR"
+  ],
+  "issued": "2006-01-09",
+  "downloads": 0,
+  "reason": "curated: heart of darkness",
+  "charCount": 237074,
+  "coverUrl": "/covers/219.jpg"
+ },
+ {
+  "id": 244,
+  "title": "A Study in Scarlet",
+  "authors": [
+   {
+    "name": "Doyle, Arthur Conan",
+    "birth": 1859,
+    "death": 1930
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Holmes, Sherlock (Fictitious character) -- Fiction",
+   "Private investigators -- England -- Fiction",
+   "Detective and mystery stories",
+   "England -- Fiction"
+  ],
+  "bookshelves": [
+   "Detective Fiction",
+   "Category: Crime, Thrillers and Mystery",
+   "Category: Novels",
+   "Category: British Literature"
+  ],
+  "lcc": [
+   "PR"
+  ],
+  "issued": "1995-04-01",
+  "downloads": 0,
+  "reason": "curated: a study in scarlet",
+  "charCount": 268777,
+  "coverUrl": "/covers/244.jpg"
+ },
+ {
+  "id": 345,
+  "title": "Dracula",
+  "authors": [
+   {
+    "name": "Stoker, Bram",
+    "birth": 1847,
+    "death": 1912
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Horror tales",
+   "Epistolary fiction",
+   "Gothic fiction",
+   "Vampires -- Fiction",
+   "Dracula, Count (Fictitious character) -- Fiction",
+   "Transylvania (Romania) -- Fiction",
+   "Whitby (England) -- Fiction"
+  ],
+  "bookshelves": [
+   "Horror",
+   "Gothic Fiction",
+   "Mystery Fiction",
+   "Movie Books",
+   "Category: Science-Fiction & Fantasy",
+   "Category: Crime, Thrillers and Mystery",
+   "Category: Novels",
+   "Category: Classics of Literature",
+   "Category: British Literature"
+  ],
+  "lcc": [
+   "PR"
+  ],
+  "issued": "1995-10-01",
+  "downloads": 0,
+  "reason": "curated: dracula",
+  "charCount": 890348,
+  "coverUrl": "/covers/345.jpg"
+ },
+ {
+  "id": 514,
+  "title": "Little Women",
+  "authors": [
+   {
+    "name": "Alcott, Louisa May",
+    "birth": 1832,
+    "death": 1888
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Autobiographical fiction",
+   "Young women -- Fiction",
+   "Sisters -- Fiction",
+   "Domestic fiction",
+   "Family life -- New England -- Fiction",
+   "New England -- Fiction",
+   "Bildungsromans",
+   "Mothers and daughters -- Fiction",
+   "March family (Fictitious characters) -- Fiction"
+  ],
+  "bookshelves": [
+   "Children's Literature",
+   "Category: Novels",
+   "Category: Classics of Literature",
+   "Category: American Literature"
+  ],
+  "lcc": [
+   "PS"
+  ],
+  "issued": "1996-05-01",
+  "downloads": 0,
+  "reason": "curated: little women",
+  "charCount": 1071398,
+  "coverUrl": "/covers/514.jpg"
+ },
+ {
+  "id": 541,
+  "title": "The Age of Innocence",
+  "authors": [
+   {
+    "name": "Wharton, Edith",
+    "birth": 1862,
+    "death": 1937
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "New York (N.Y.) -- Fiction",
+   "Love stories",
+   "Domestic fiction",
+   "Married people -- Fiction",
+   "Triangles (Interpersonal relations) -- Fiction",
+   "Separated people -- Fiction",
+   "Upper class -- Fiction"
+  ],
+  "bookshelves": [
+   "Movie Books",
+   "Bestsellers, American, 1895-1923",
+   "Category: Novels",
+   "Category: American Literature"
+  ],
+  "lcc": [
+   "PS"
+  ],
+  "issued": "1996-05-01",
+  "downloads": 0,
+  "reason": "curated: the age of innocence",
+  "charCount": 609882,
+  "coverUrl": "/covers/541.jpg"
+ },
+ {
+  "id": 600,
+  "title": "Notes from the Underground",
+  "authors": [
+   {
+    "name": "Dostoyevsky, Fyodor",
+    "birth": 1821,
+    "death": 1881
+   },
+   {
+    "name": "Garnett, Constance",
+    "birth": null,
+    "death": null
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Political fiction",
+   "Russia -- History -- 1801-1917 -- Fiction",
+   "Russia -- Officials and employees -- Fiction"
+  ],
+  "bookshelves": [
+   "Category: Novels",
+   "Category: Russian Literature"
+  ],
+  "lcc": [
+   "PG"
+  ],
+  "issued": "1996-07-01",
+  "downloads": 0,
+  "reason": "curated: notes from the underground",
+  "charCount": 266972,
+  "coverUrl": "/covers/600.jpg"
+ },
+ {
+  "id": 730,
+  "title": "Oliver Twist",
+  "authors": [
+   {
+    "name": "Dickens, Charles",
+    "birth": 1812,
+    "death": 1870
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Orphans -- Fiction",
+   "London (England) -- Fiction",
+   "Bildungsromans",
+   "Boys -- Fiction",
+   "Criminals -- Fiction",
+   "Kidnapping victims -- Fiction"
+  ],
+  "bookshelves": [
+   "Category: Novels",
+   "Category: Classics of Literature",
+   "Category: British Literature"
+  ],
+  "lcc": [
+   "PR"
+  ],
+  "issued": "1996-11-01",
+  "downloads": 0,
+  "reason": "curated: oliver twist",
+  "charCount": 955858,
+  "coverUrl": "/covers/730.jpg"
+ },
+ {
+  "id": 766,
+  "title": "David Copperfield",
+  "authors": [
+   {
+    "name": "Dickens, Charles",
+    "birth": 1812,
+    "death": 1870
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Orphans -- Fiction",
+   "Autobiographical fiction",
+   "England -- Fiction",
+   "Bildungsromans",
+   "Young men -- Fiction",
+   "Boys -- Fiction",
+   "Stepfathers -- Fiction",
+   "Child labor -- Fiction"
+  ],
+  "bookshelves": [
+   "Harvard Classics",
+   "Category: Novels",
+   "Category: Classics of Literature",
+   "Category: British Literature"
+  ],
+  "lcc": [
+   "PR"
+  ],
+  "issued": "1996-12-01",
+  "downloads": 0,
+  "reason": "curated: david copperfield",
+  "charCount": 2033321,
+  "coverUrl": "/covers/766.jpg"
+ },
+ {
+  "id": 844,
+  "title": "The Importance of Being Earnest: A Trivial Comedy for Serious People",
+  "authors": [
+   {
+    "name": "Wilde, Oscar",
+    "birth": 1854,
+    "death": 1900
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Comedy plays",
+   "England -- Drama",
+   "Identity (Psychology) -- Drama",
+   "Foundlings -- Drama"
+  ],
+  "bookshelves": [
+   "Plays",
+   "Category: Plays/Films/Dramas",
+   "Category: British Literature"
+  ],
+  "lcc": [
+   "PR"
+  ],
+  "issued": "1997-03-01",
+  "downloads": 0,
+  "reason": "curated: the importance of being earnest",
+  "charCount": 141840,
+  "coverUrl": "/covers/844.jpg"
+ },
+ {
+  "id": 910,
+  "title": "White Fang",
+  "authors": [
+   {
+    "name": "London, Jack",
+    "birth": 1876,
+    "death": 1916
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Wolfdogs -- Fiction",
+   "Adventure stories",
+   "Canada, Northern -- Fiction"
+  ],
+  "bookshelves": [
+   "Adventure",
+   "Movie Books",
+   "Category: Adventure",
+   "Category: Novels",
+   "Category: American Literature"
+  ],
+  "lcc": [
+   "PS"
+  ],
+  "issued": "1997-05-01",
+  "downloads": 0,
+  "reason": "curated: white fang",
+  "charCount": 428909,
+  "coverUrl": "/covers/910.jpg"
+ },
+ {
+  "id": 913,
+  "title": "A Hero of Our Time",
+  "authors": [
+   {
+    "name": "Lermontov, Mikhail Iurevich",
+    "birth": 1814,
+    "death": 1841
+   },
+   {
+    "name": "Murray, Marr [Translator]",
+    "birth": null,
+    "death": null
+   },
+   {
+    "name": "Wisdom, J. H. [Translator]",
+    "birth": null,
+    "death": null
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Psychological fiction",
+   "Caucasus -- Fiction",
+   "Russia -- Social life and customs -- 1533-1917 -- Fiction",
+   "Russia -- History, Military -- 1801-1917 -- Fiction"
+  ],
+  "bookshelves": [
+   "Category: Novels",
+   "Category: Classics of Literature",
+   "Category: Russian Literature"
+  ],
+  "lcc": [
+   "PG"
+  ],
+  "issued": "1997-05-01",
+  "downloads": 0,
+  "reason": "curated: a hero of our time",
+  "charCount": 361922,
+  "coverUrl": "/covers/913.jpg"
+ },
+ {
+  "id": 981,
+  "title": "Beowulf",
+  "authors": [
+   {
+    "name": "Gummere, Francis Barton",
+    "birth": null,
+    "death": null
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Epic poetry, English (Old)",
+   "Monsters -- Poetry",
+   "Dragons -- Poetry",
+   "Scandinavia -- Poetry"
+  ],
+  "bookshelves": [
+   "Poetry",
+   "Category: Poetry",
+   "Category: Mythology, Legends & Folklore",
+   "Category: Classics of Literature",
+   "Category: British Literature"
+  ],
+  "lcc": [
+   "PR"
+  ],
+  "issued": "1997-07-01",
+  "downloads": 0,
+  "reason": "curated: beowulf",
+  "charCount": 170898,
+  "coverUrl": "/covers/981.jpg"
+ },
+ {
+  "id": 996,
+  "title": "Don Quixote",
+  "authors": [
+   {
+    "name": "Cervantes Saavedra, Miguel de",
+    "birth": 1547,
+    "death": 1616
+   },
+   {
+    "name": "Ormsby, John",
+    "birth": null,
+    "death": null
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Spain -- Social life and customs -- 16th century -- Fiction",
+   "Knights and knighthood -- Spain -- Fiction",
+   "Picaresque literature",
+   "Romances"
+  ],
+  "bookshelves": [
+   "Best Books Ever Listings",
+   "Harvard Classics",
+   "Category: Novels",
+   "Category: Classics of Literature"
+  ],
+  "lcc": [
+   "PQ"
+  ],
+  "issued": "2004-07-27",
+  "downloads": 0,
+  "reason": "curated: don quixote",
+  "charCount": 2391678,
+  "coverUrl": "/covers/996.jpg"
+ },
+ {
+  "id": 1065,
+  "title": "The Raven",
+  "authors": [
+   {
+    "name": "Poe, Edgar Allan",
+    "birth": 1809,
+    "death": 1849
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Ravens -- Poetry",
+   "Fantasy poetry, American"
+  ],
+  "bookshelves": [
+   "Category: Poetry",
+   "Category: Classics of Literature",
+   "Category: American Literature"
+  ],
+  "lcc": [
+   "PS"
+  ],
+  "issued": "1997-10-01",
+  "downloads": 0,
+  "reason": "curated: the raven",
+  "charCount": 27244,
+  "coverUrl": "/covers/1065.jpg"
+ },
+ {
+  "id": 1081,
+  "title": "Dead Souls",
+  "authors": [
+   {
+    "name": "Gogol, Nikolai Vasilevich",
+    "birth": 1809,
+    "death": 1852
+   },
+   {
+    "name": "Hogarth, D. J. [Translator]",
+    "birth": null,
+    "death": null
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Satire",
+   "Humorous stories",
+   "Russia -- Social life and customs -- 1533-1917 -- Fiction",
+   "Swindlers and swindling -- Russia -- Fiction"
+  ],
+  "bookshelves": [
+   "Best Books Ever Listings",
+   "Category: Novels",
+   "Category: Russian Literature"
+  ],
+  "lcc": [
+   "PG"
+  ],
+  "issued": "1997-10-01",
+  "downloads": 0,
+  "reason": "curated: dead souls",
+  "charCount": 856911,
+  "coverUrl": "/covers/1081.jpg"
+ },
+ {
+  "id": 1112,
+  "title": "Romeo and Juliet",
+  "authors": [
+   {
+    "name": "Shakespeare, William",
+    "birth": 1564,
+    "death": 1616
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Vendetta -- Drama",
+   "Youth -- Drama",
+   "Verona (Italy) -- Drama",
+   "Juliet (Fictitious character) -- Drama",
+   "Romeo (Fictitious character) -- Drama",
+   "Conflict of generations -- Drama"
+  ],
+  "bookshelves": [
+   "Italy",
+   "Category: Romance",
+   "Category: Plays/Films/Dramas",
+   "Category: Classics of Literature",
+   "Category: British Literature"
+  ],
+  "lcc": [
+   "PR"
+  ],
+  "issued": "1997-11-01",
+  "downloads": 0,
+  "reason": "curated: romeo and juliet",
+  "charCount": 163481,
+  "coverUrl": "/covers/1112.jpg"
+ },
+ {
+  "id": 1113,
+  "title": "A Midsummer Night's Dream",
+  "authors": [
+   {
+    "name": "Shakespeare, William",
+    "birth": 1564,
+    "death": 1616
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Comedy plays",
+   "Courtship -- Drama",
+   "Athens (Greece) -- Drama",
+   "Fairy plays"
+  ],
+  "bookshelves": [
+   "Category: Plays/Films/Dramas",
+   "Category: Classics of Literature",
+   "Category: British Literature"
+  ],
+  "lcc": [
+   "PR"
+  ],
+  "issued": "1997-11-01",
+  "downloads": 0,
+  "reason": "curated: a midsummer night s dream",
+  "charCount": 119526,
+  "coverUrl": "/covers/1113.jpg"
+ },
+ {
+  "id": 1122,
+  "title": "Hamlet",
+  "authors": [
+   {
+    "name": "Shakespeare, William",
+    "birth": 1564,
+    "death": 1616
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Tragedies (Drama)",
+   "Hamlet (Legendary character) -- Drama",
+   "Kings and rulers -- Succession -- Drama",
+   "Murder victims' families -- Drama",
+   "Fathers -- Death -- Drama",
+   "Revenge -- Drama",
+   "Princes -- Drama",
+   "Denmark -- Drama"
+  ],
+  "bookshelves": [
+   "Best Books Ever Listings",
+   "Category: Plays/Films/Dramas",
+   "Category: Classics of Literature",
+   "Category: British Literature"
+  ],
+  "lcc": [
+   "PR"
+  ],
+  "issued": "1997-12-01",
+  "downloads": 0,
+  "reason": "curated: hamlet",
+  "charCount": 191297,
+  "coverUrl": "/covers/1122.jpg"
+ },
+ {
+  "id": 1129,
+  "title": "The Tragedy of Macbeth",
+  "authors": [
+   {
+    "name": "Shakespeare, William",
+    "birth": 1564,
+    "death": 1616
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Tragedies (Drama)",
+   "Regicides -- Drama",
+   "Macbeth, King of Scotland, active 11th century -- Drama",
+   "Scotland -- Kings and rulers -- Drama"
+  ],
+  "bookshelves": [
+   "Category: Plays/Films/Dramas",
+   "Category: Classics of Literature",
+   "Category: British Literature"
+  ],
+  "lcc": [
+   "PR"
+  ],
+  "issued": "1997-12-01",
+  "downloads": 0,
+  "reason": "curated: macbeth",
+  "charCount": 127214,
+  "coverUrl": "/covers/1129.jpg"
+ },
+ {
+  "id": 1184,
+  "title": "The Count of Monte Cristo",
+  "authors": [
+   {
+    "name": "Dumas, Alexandre",
+    "birth": 1802,
+    "death": 1870
+   },
+   {
+    "name": "Maquet, Auguste",
+    "birth": 1813,
+    "death": 1888
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Historical fiction",
+   "Revenge -- Fiction",
+   "Adventure stories",
+   "Prisoners -- Fiction",
+   "France -- History -- 19th century -- Fiction",
+   "Pirates -- Fiction",
+   "Dantès, Edmond (Fictitious character) -- Fiction"
+  ],
+  "bookshelves": [
+   "Adventure",
+   "Movie Books",
+   "Category: Adventure",
+   "Category: Novels",
+   "Category: Classics of Literature",
+   "Category: French Literature"
+  ],
+  "lcc": [
+   "PQ"
+  ],
+  "issued": "1998-01-01",
+  "downloads": 0,
+  "reason": "curated: the count of monte cristo",
+  "charCount": 2785469,
+  "coverUrl": "/covers/1184.jpg"
+ },
+ {
+  "id": 1197,
+  "title": "Taras Bulba, and Other Tales",
+  "authors": [
+   {
+    "name": "Gogol, Nikolai Vasilevich",
+    "birth": 1809,
+    "death": 1852
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Short stories",
+   "Russia -- Fiction"
+  ],
+  "bookshelves": [
+   "Category: Short Stories",
+   "Category: Historical Novels",
+   "Category: Russian Literature"
+  ],
+  "lcc": [
+   "PG"
+  ],
+  "issued": "1998-02-01",
+  "downloads": 0,
+  "reason": "curated: taras bulba",
+  "charCount": 655312,
+  "coverUrl": "/covers/1197.jpg"
+ },
+ {
+  "id": 1257,
+  "title": "The three musketeers",
+  "authors": [
+   {
+    "name": "Dumas, Alexandre",
+    "birth": 1802,
+    "death": 1870
+   },
+   {
+    "name": "Maquet, Auguste",
+    "birth": 1813,
+    "death": 1888
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Historical fiction",
+   "France -- History -- Louis XIII, 1610-1643 -- Fiction",
+   "Adventure and adventurers -- Fiction",
+   "Swordsmen -- Fiction"
+  ],
+  "bookshelves": [
+   "Adventure",
+   "Historical Fiction",
+   "Best Books Ever Listings",
+   "Movie Books",
+   "Category: Adventure",
+   "Category: Novels",
+   "Category: Classics of Literature",
+   "Category: French Literature"
+  ],
+  "lcc": [
+   "PQ"
+  ],
+  "issued": "1998-03-01",
+  "downloads": 0,
+  "reason": "curated: the three musketeers",
+  "charCount": 1388843,
+  "coverUrl": "/covers/1257.jpg"
+ },
+ {
+  "id": 1268,
+  "title": "The Mysterious Island",
+  "authors": [
+   {
+    "name": "Verne, Jules",
+    "birth": 1828,
+    "death": 1905
+   },
+   {
+    "name": "Kingston, Agnes Kinloch",
+    "birth": null,
+    "death": null
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Science fiction",
+   "Adventure stories",
+   "Castaways -- Fiction",
+   "Islands of the Pacific -- Fiction"
+  ],
+  "bookshelves": [
+   "Science Fiction",
+   "Category: Science-Fiction & Fantasy",
+   "Category: Adventure",
+   "Category: Novels",
+   "Category: French Literature"
+  ],
+  "lcc": [
+   "PQ"
+  ],
+  "issued": "1998-04-01",
+  "downloads": 0,
+  "reason": "curated: the mysterious island",
+  "charCount": 1171510,
+  "coverUrl": "/covers/1268.jpg"
+ },
+ {
+  "id": 1322,
+  "title": "Leaves of Grass",
+  "authors": [
+   {
+    "name": "Whitman, Walt",
+    "birth": 1819,
+    "death": 1892
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "American poetry -- 19th century"
+  ],
+  "bookshelves": [
+   "Best Books Ever Listings",
+   "Poetry",
+   "Banned Books from Anne Haight's list",
+   "Category: Poetry",
+   "Category: Classics of Literature",
+   "Category: American Literature"
+  ],
+  "lcc": [
+   "PS"
+  ],
+  "issued": "1998-05-01",
+  "downloads": 0,
+  "reason": "curated: leaves of grass",
+  "charCount": 780492,
+  "coverUrl": "/covers/1322.jpg"
+ },
+ {
+  "id": 1342,
+  "title": "Pride and Prejudice",
+  "authors": [
+   {
+    "name": "Austen, Jane",
+    "birth": 1775,
+    "death": 1817
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "England -- Fiction",
+   "Young women -- Fiction",
+   "Love stories",
+   "Sisters -- Fiction",
+   "Domestic fiction",
+   "Courtship -- Fiction",
+   "Social classes -- Fiction"
+  ],
+  "bookshelves": [
+   "Best Books Ever Listings",
+   "Harvard Classics",
+   "Category: Romance",
+   "Category: Novels",
+   "Category: Classics of Literature",
+   "Category: British Literature"
+  ],
+  "lcc": [
+   "PR"
+  ],
+  "issued": "1998-06-01",
+  "downloads": 0,
+  "reason": "curated: pride and prejudice",
+  "charCount": 772386,
+  "coverUrl": "/covers/1342.jpg"
+ },
+ {
+  "id": 1399,
+  "title": "Anna Karenina",
+  "authors": [
+   {
+    "name": "Tolstoy, Leo",
+    "birth": 1828,
+    "death": 1910
+   },
+   {
+    "name": "Garnett, Constance",
+    "birth": null,
+    "death": null
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Adultery -- Fiction",
+   "Didactic fiction",
+   "Love stories",
+   "Married women -- Fiction",
+   "Russia -- Fiction"
+  ],
+  "bookshelves": [
+   "Best Books Ever Listings",
+   "Harvard Classics",
+   "Movie Books",
+   "Category: Novels",
+   "Category: Classics of Literature",
+   "Category: Russian Literature"
+  ],
+  "lcc": [
+   "PG"
+  ],
+  "issued": "1998-07-01",
+  "downloads": 0,
+  "reason": "curated: anna karenina",
+  "charCount": 2067952,
+  "coverUrl": "/covers/1399.jpg"
+ },
+ {
+  "id": 1400,
+  "title": "Great Expectations",
+  "authors": [
+   {
+    "name": "Dickens, Charles",
+    "birth": 1812,
+    "death": 1870
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Orphans -- Fiction",
+   "England -- Fiction",
+   "Revenge -- Fiction",
+   "Bildungsromans",
+   "Young men -- Fiction",
+   "Man-woman relationships -- Fiction",
+   "Ex-convicts -- Fiction",
+   "Benefactors -- Fiction"
+  ],
+  "bookshelves": [
+   "Best Books Ever Listings",
+   "Category: Novels",
+   "Category: Classics of Literature",
+   "Category: British Literature"
+  ],
+  "lcc": [
+   "PR"
+  ],
+  "issued": "1998-07-01",
+  "downloads": 0,
+  "reason": "curated: great expectations",
+  "charCount": 1058204,
+  "coverUrl": "/covers/1400.jpg"
+ },
+ {
+  "id": 1597,
+  "title": "Andersen's Fairy Tales",
+  "authors": [
+   {
+    "name": "Andersen, H. C. (Hans Christian)",
+    "birth": 1805,
+    "death": 1875
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Fairy tales",
+   "Fairy tales -- Denmark",
+   "Children's stories, Danish -- Translations into English"
+  ],
+  "bookshelves": [
+   "Best Books Ever Listings",
+   "Harvard Classics",
+   "Children's Myths, Fairy Tales, etc.",
+   "Category: Short Stories",
+   "Category: Children & Young Adult Reading",
+   "Category: Mythology, Legends & Folklore",
+   "Category: Classics of Literature"
+  ],
+  "lcc": [
+   "PZ"
+  ],
+  "issued": "1999-01-01",
+  "downloads": 0,
+  "reason": "curated: andersen s fairy tales",
+  "charCount": 329056,
+  "coverUrl": "/covers/1597.jpg"
+ },
+ {
+  "id": 1661,
+  "title": "The Adventures of Sherlock Holmes",
+  "authors": [
+   {
+    "name": "Doyle, Arthur Conan",
+    "birth": 1859,
+    "death": 1930
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Holmes, Sherlock (Fictitious character) -- Fiction",
+   "Private investigators -- England -- Fiction",
+   "Detective and mystery stories, English"
+  ],
+  "bookshelves": [
+   "Detective Fiction",
+   "Contemporary Reviews",
+   "Banned Books from Anne Haight's list",
+   "Category: Short Stories",
+   "Category: Crime, Thrillers and Mystery",
+   "Category: British Literature"
+  ],
+  "lcc": [
+   "PR"
+  ],
+  "issued": "1999-03-01",
+  "downloads": 0,
+  "reason": "curated: the adventures of sherlock holmes",
+  "charCount": 607606,
+  "coverUrl": "/covers/1661.jpg"
+ },
+ {
+  "id": 1727,
+  "title": "The Odyssey Rendered into English prose for the use of those who cannot read the original",
+  "authors": [
+   {
+    "name": "Homer, 751? BCE-651? BCE",
+    "birth": null,
+    "death": null
+   },
+   {
+    "name": "Butler, Samuel",
+    "birth": null,
+    "death": null
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Homer -- Translations into English",
+   "Epic poetry, Greek -- Translations into English",
+   "Odysseus, King of Ithaca (Mythological character)"
+  ],
+  "bookshelves": [
+   "Classical Antiquity",
+   "Harvard Classics",
+   "Category: Poetry",
+   "Category: Mythology, Legends & Folklore",
+   "Category: Classics of Literature"
+  ],
+  "lcc": [
+   "PA"
+  ],
+  "issued": "1999-04-01",
+  "downloads": 0,
+  "reason": "curated: the odyssey",
+  "charCount": 717782,
+  "coverUrl": "/covers/1727.jpg"
+ },
+ {
+  "id": 1756,
+  "title": "Uncle Vanya: Scenes from Country Life in Four Acts",
+  "authors": [
+   {
+    "name": "Chekhov, Anton Pavlovich",
+    "birth": 1860,
+    "death": 1904
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Russia -- Social life and customs -- Drama",
+   "Russian drama -- Translations into English",
+   "Country life -- Russia -- Drama",
+   "Families -- Russia -- Drama"
+  ],
+  "bookshelves": [
+   "Category: Plays/Films/Dramas",
+   "Category: Russian Literature"
+  ],
+  "lcc": [
+   "PG"
+  ],
+  "issued": "1999-05-01",
+  "downloads": 0,
+  "reason": "curated: uncle vanya",
+  "charCount": 111689,
+  "coverUrl": "/covers/1756.jpg"
+ },
+ {
+  "id": 1837,
+  "title": "The Prince and the Pauper",
+  "authors": [
+   {
+    "name": "Twain, Mark",
+    "birth": 1835,
+    "death": 1910
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Historical fiction",
+   "London (England) -- Fiction",
+   "Impostors and imposture -- Fiction",
+   "Boys -- Fiction",
+   "Social classes -- Fiction",
+   "Princes -- Fiction",
+   "Edward VI, King of England, 1537-1553 -- Fiction",
+   "Poor children -- Fiction",
+   "Lookalikes -- Fiction"
+  ],
+  "bookshelves": [
+   "Historical Fiction",
+   "Category: Historical Novels",
+   "Category: Children & Young Adult Reading",
+   "Category: Classics of Literature",
+   "Category: British Literature"
+  ],
+  "lcc": [
+   "PS"
+  ],
+  "issued": "2004-07-05",
+  "downloads": 0,
+  "reason": "curated: the prince and the pauper",
+  "charCount": 431844,
+  "coverUrl": "/covers/1837.jpg"
+ },
+ {
+  "id": 1952,
+  "title": "The Yellow Wallpaper",
+  "authors": [
+   {
+    "name": "Gilman, Charlotte Perkins",
+    "birth": 1860,
+    "death": 1935
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Psychological fiction",
+   "Mentally ill women -- Fiction",
+   "Feminist fiction",
+   "Married women -- Psychology -- Fiction",
+   "Sex role -- Fiction"
+  ],
+  "bookshelves": [
+   "Gothic Fiction",
+   "Category: Short Stories",
+   "Category: American Literature"
+  ],
+  "lcc": [
+   "PS"
+  ],
+  "issued": "1999-11-01",
+  "downloads": 0,
+  "reason": "curated: the yellow wallpaper",
+  "charCount": 52571,
+  "coverUrl": "/covers/1952.jpg"
+ },
+ {
+  "id": 1995,
+  "title": "The Divine Comedy, Volume 1, Hell",
+  "authors": [
+   {
+    "name": "Dante Alighieri, 1265-1321",
+    "birth": null,
+    "death": null
+   },
+   {
+    "name": "Norton, Charles Eliot",
+    "birth": null,
+    "death": null
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Hell -- Poetry",
+   "Epic poetry, Italian -- Translations into English",
+   "Italian poetry -- To 1400 -- Translations into English"
+  ],
+  "bookshelves": [
+   "Italy",
+   "Harvard Classics",
+   "Category: Poetry",
+   "Category: Mythology, Legends & Folklore",
+   "Category: Classics of Literature"
+  ],
+  "lcc": [
+   "PQ"
+  ],
+  "issued": "1999-12-01",
+  "downloads": 0,
+  "reason": "curated: the divine comedy",
+  "charCount": 290820,
+  "coverUrl": "/covers/1995.jpg"
+ },
+ {
+  "id": 2097,
+  "title": "The Sign of the Four",
+  "authors": [
+   {
+    "name": "Doyle, Arthur Conan",
+    "birth": 1859,
+    "death": 1930
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Holmes, Sherlock (Fictitious character) -- Fiction",
+   "Private investigators -- England -- Fiction",
+   "Detective and mystery stories"
+  ],
+  "bookshelves": [
+   "Detective Fiction",
+   "Category: Crime, Thrillers and Mystery",
+   "Category: Novels",
+   "Category: British Literature"
+  ],
+  "lcc": [
+   "PR"
+  ],
+  "issued": "2000-03-01",
+  "downloads": 0,
+  "reason": "curated: the sign of the four",
+  "charCount": 261152,
+  "coverUrl": "/covers/2097.jpg"
+ },
+ {
+  "id": 2197,
+  "title": "The Gambler",
+  "authors": [
+   {
+    "name": "Dostoyevsky, Fyodor",
+    "birth": 1821,
+    "death": 1881
+   },
+   {
+    "name": "Hogarth, C. J. (Charles James)",
+    "birth": null,
+    "death": null
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Psychological fiction",
+   "Gamblers -- Fiction",
+   "Gambling -- Fiction",
+   "Families -- Fiction",
+   "Russians -- Germany -- Fiction",
+   "Chance -- Fiction"
+  ],
+  "bookshelves": [
+   "Category: Novels",
+   "Category: Russian Literature"
+  ],
+  "lcc": [
+   "PG"
+  ],
+  "issued": "2000-05-01",
+  "downloads": 0,
+  "reason": "curated: the gambler",
+  "charCount": 364558,
+  "coverUrl": "/covers/2197.jpg"
+ },
+ {
+  "id": 2199,
+  "title": "The Iliad",
+  "authors": [
+   {
+    "name": "Homer, 751? BCE-651? BCE",
+    "birth": null,
+    "death": null
+   },
+   {
+    "name": "Butler, Samuel",
+    "birth": null,
+    "death": null
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Classical literature",
+   "Epic poetry, Greek -- Translations into English",
+   "Achilles (Mythological character)",
+   "Trojan War"
+  ],
+  "bookshelves": [
+   "Classical Antiquity",
+   "Category: Poetry",
+   "Category: Mythology, Legends & Folklore",
+   "Category: Classics of Literature",
+   "Category: History - Ancient"
+  ],
+  "lcc": [
+   "PA"
+  ],
+  "issued": "2000-06-01",
+  "downloads": 0,
+  "reason": "curated: the iliad",
+  "charCount": 928957,
+  "coverUrl": "/covers/2199.jpg"
+ },
+ {
+  "id": 2500,
+  "title": "Siddhartha",
+  "authors": [
+   {
+    "name": "Hesse, Hermann",
+    "birth": 1877,
+    "death": 1962
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Gautama Buddha -- Fiction",
+   "India -- Social life and customs -- Fiction",
+   "Spiritual life -- Fiction",
+   "Self-realization -- Fiction",
+   "Buddhism -- Fiction",
+   "Buddhist philosophy -- Fiction",
+   "Brahmans -- Fiction",
+   "India -- Religion -- Fiction"
+  ],
+  "bookshelves": [
+   "Category: Novels",
+   "Category: German Literature",
+   "Category: Philosophy & Ethics",
+   "Nobel Prizes in Literature"
+  ],
+  "lcc": [
+   "PT"
+  ],
+  "issued": "2001-02-01",
+  "downloads": 0,
+  "reason": "curated: siddhartha",
+  "charCount": 242505,
+  "coverUrl": "/covers/2500.jpg"
+ },
+ {
+  "id": 2554,
+  "title": "Crime and Punishment",
+  "authors": [
+   {
+    "name": "Dostoyevsky, Fyodor",
+    "birth": 1821,
+    "death": 1881
+   },
+   {
+    "name": "Garnett, Constance",
+    "birth": null,
+    "death": null
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Detective and mystery stories",
+   "Psychological fiction",
+   "Saint Petersburg (Russia) -- Fiction",
+   "Murder -- Fiction",
+   "Crime -- Psychological aspects -- Fiction"
+  ],
+  "bookshelves": [
+   "Best Books Ever Listings",
+   "Crime Fiction",
+   "Harvard Classics",
+   "Category: Crime, Thrillers and Mystery",
+   "Category: Novels",
+   "Category: Classics of Literature",
+   "Category: Russian Literature"
+  ],
+  "lcc": [
+   "PG"
+  ],
+  "issued": "2006-03-28",
+  "downloads": 0,
+  "reason": "curated: crime and punishment",
+  "charCount": 1202773,
+  "coverUrl": "/covers/2554.jpg"
+ },
+ {
+  "id": 2591,
+  "title": "Grimms' Fairy Tales",
+  "authors": [
+   {
+    "name": "Grimm, Jacob",
+    "birth": 1785,
+    "death": 1863
+   },
+   {
+    "name": "Grimm, Wilhelm",
+    "birth": 1786,
+    "death": 1859
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Fairy tales -- Germany"
+  ],
+  "bookshelves": [
+   "Category: Short Stories",
+   "Category: Children & Young Adult Reading",
+   "Category: Mythology, Legends & Folklore",
+   "Category: German Literature"
+  ],
+  "lcc": [
+   "PT"
+  ],
+  "issued": "2001-04-01",
+  "downloads": 0,
+  "reason": "curated: grimms' fairy tales",
+  "charCount": 560164,
+  "coverUrl": "/covers/2591.jpg"
+ },
+ {
+  "id": 2600,
+  "title": "War and Peace",
+  "authors": [
+   {
+    "name": "Tolstoy, Leo",
+    "birth": 1828,
+    "death": 1910
+   },
+   {
+    "name": "Maude, Aylmer",
+    "birth": null,
+    "death": null
+   },
+   {
+    "name": "Maude, Louise",
+    "birth": null,
+    "death": null
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Historical fiction",
+   "War stories",
+   "Napoleonic Wars, 1800-1815 -- Campaigns -- Russia -- Fiction",
+   "Russia -- History -- Alexander I, 1801-1825 -- Fiction",
+   "Aristocracy (Social class) -- Russia -- Fiction"
+  ],
+  "bookshelves": [
+   "Napoleonic(Bookshelf)",
+   "Opera",
+   "Historical Fiction",
+   "Best Books Ever Listings",
+   "Movie Books",
+   "Category: Historical Novels",
+   "Category: Novels",
+   "Category: Classics of Literature",
+   "Category: Russian Literature"
+  ],
+  "lcc": [
+   "PG"
+  ],
+  "issued": "2001-04-01",
+  "downloads": 0,
+  "reason": "curated: war and peace",
+  "charCount": 3359610,
+  "coverUrl": "/covers/2600.jpg"
+ },
+ {
+  "id": 2638,
+  "title": "The Idiot",
+  "authors": [
+   {
+    "name": "Dostoyevsky, Fyodor",
+    "birth": 1821,
+    "death": 1881
+   },
+   {
+    "name": "Martin, Eva (Translator) [Translator]",
+    "birth": null,
+    "death": null
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Historical fiction",
+   "Russia -- Social conditions -- 1801-1917 -- Fiction"
+  ],
+  "bookshelves": [
+   "Best Books Ever Listings",
+   "Category: Novels",
+   "Category: Russian Literature"
+  ],
+  "lcc": [
+   "PG"
+  ],
+  "issued": "2001-05-01",
+  "downloads": 0,
+  "reason": "curated: the idiot",
+  "charCount": 1427859,
+  "coverUrl": "/covers/2638.jpg"
+ },
+ {
+  "id": 2814,
+  "title": "Dubliners",
+  "authors": [
+   {
+    "name": "Joyce, James",
+    "birth": 1882,
+    "death": 1941
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Short stories",
+   "Dublin (Ireland) -- Fiction"
+  ],
+  "bookshelves": [
+   "Banned Books from Anne Haight's list",
+   "Category: Short Stories",
+   "Category: British Literature"
+  ],
+  "lcc": [
+   "PR"
+  ],
+  "issued": "2001-09-01",
+  "downloads": 0,
+  "reason": "curated: dubliners",
+  "charCount": 405706,
+  "coverUrl": "/covers/2814.jpg"
+ },
+ {
+  "id": 2852,
+  "title": "The Hound of the Baskervilles",
+  "authors": [
+   {
+    "name": "Doyle, Arthur Conan",
+    "birth": 1859,
+    "death": 1930
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Holmes, Sherlock (Fictitious character) -- Fiction",
+   "Private investigators -- England -- Fiction",
+   "Dogs -- Fiction",
+   "Detective and mystery stories",
+   "Blessing and cursing -- Fiction",
+   "Dartmoor (England) -- Fiction"
+  ],
+  "bookshelves": [
+   "Detective Fiction",
+   "Bestsellers, American, 1895-1923",
+   "Category: Crime, Thrillers and Mystery",
+   "Category: Novels",
+   "Category: Classics of Literature",
+   "Category: British Literature"
+  ],
+  "lcc": [
+   "PR"
+  ],
+  "issued": "2001-10-01",
+  "downloads": 0,
+  "reason": "curated: the hound of the baskervilles",
+  "charCount": 388057,
+  "coverUrl": "/covers/2852.jpg"
+ },
+ {
+  "id": 5200,
+  "title": "Metamorphosis",
+  "authors": [
+   {
+    "name": "Kafka, Franz",
+    "birth": 1883,
+    "death": 1924
+   },
+   {
+    "name": "Wyllie, David (Translator) [Translator]",
+    "birth": null,
+    "death": null
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Psychological fiction",
+   "Metamorphosis -- Fiction"
+  ],
+  "bookshelves": [
+   "Horror",
+   "Category: Novels",
+   "Category: Classics of Literature",
+   "Category: German Literature"
+  ],
+  "lcc": [
+   "PT"
+  ],
+  "issued": "2005-08-17",
+  "downloads": 0,
+  "reason": "curated: metamorphosis",
+  "charCount": 141933,
+  "coverUrl": "/covers/5200.jpg"
+ },
+ {
+  "id": 5230,
+  "title": "The Invisible Man: A Grotesque Romance",
+  "authors": [
+   {
+    "name": "Wells, H. G. (Herbert George)",
+    "birth": 1866,
+    "death": 1946
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Science fiction",
+   "Psychological fiction",
+   "Scientists -- Fiction",
+   "Mentally ill -- Fiction"
+  ],
+  "bookshelves": [
+   "Movie Books",
+   "Category: Science-Fiction & Fantasy",
+   "Category: Novels",
+   "Category: British Literature"
+  ],
+  "lcc": [
+   "PR"
+  ],
+  "issued": "2004-03-01",
+  "downloads": 0,
+  "reason": "curated: the invisible man",
+  "charCount": 306387,
+  "coverUrl": "/covers/5230.jpg"
+ },
+ {
+  "id": 5316,
+  "title": "Красавице, которая нюхала табак",
+  "authors": [
+   {
+    "name": "Pushkin, Aleksandr Sergeevich",
+    "birth": 1799,
+    "death": 1837
+   }
+  ],
+  "language": "ru",
+  "subjects": [
+   "Poetry"
+  ],
+  "bookshelves": [
+   "Category: Poetry",
+   "Category: Russian Literature"
+  ],
+  "lcc": [
+   "PG"
+  ],
+  "issued": "2004-03-01",
+  "downloads": 0,
+  "reason": "ru",
+  "charCount": 22750,
+  "coverUrl": "/covers/5316.jpg"
+ },
+ {
+  "id": 8117,
+  "title": "The possessed",
+  "authors": [
+   {
+    "name": "Dostoyevsky, Fyodor",
+    "birth": 1821,
+    "death": 1881
+   },
+   {
+    "name": "Garnett, Constance",
+    "birth": null,
+    "death": null
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Political fiction",
+   "Russia -- Social life and customs -- 1533-1917 -- Fiction",
+   "Nihilism -- Fiction",
+   "Terrorists -- Russia -- Fiction"
+  ],
+  "bookshelves": [
+   "Best Books Ever Listings",
+   "Category: Novels",
+   "Category: Russian Literature"
+  ],
+  "lcc": [
+   "PG"
+  ],
+  "issued": "2005-05-01",
+  "downloads": 0,
+  "reason": "curated: the possessed",
+  "charCount": 1483137,
+  "coverUrl": "/covers/8117.jpg"
+ },
+ {
+  "id": 13415,
+  "title": "The Lady with the Dog and Other Stories",
+  "authors": [
+   {
+    "name": "Chekhov, Anton Pavlovich",
+    "birth": 1860,
+    "death": 1904
+   },
+   {
+    "name": "Garnett, Constance",
+    "birth": null,
+    "death": null
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Russia -- Social life and customs -- Fiction",
+   "Chekhov, Anton Pavlovich, 1860-1904 -- Translations into English"
+  ],
+  "bookshelves": [
+   "Category: Short Stories",
+   "Category: Russian Literature"
+  ],
+  "lcc": [
+   "PG"
+  ],
+  "issued": "2004-09-09",
+  "downloads": 0,
+  "reason": "curated: the lady with the dog",
+  "charCount": 423298,
+  "coverUrl": "/covers/13415.jpg"
+ },
+ {
+  "id": 13416,
+  "title": "The Darling and Other Stories",
+  "authors": [
+   {
+    "name": "Chekhov, Anton Pavlovich",
+    "birth": 1860,
+    "death": 1904
+   },
+   {
+    "name": "Garnett, Constance",
+    "birth": null,
+    "death": null
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Russia -- Social life and customs -- Fiction",
+   "Chekhov, Anton Pavlovich, 1860-1904 -- Translations into English"
+  ],
+  "bookshelves": [
+   "Category: Short Stories",
+   "Category: Russian Literature"
+  ],
+  "lcc": [
+   "PG"
+  ],
+  "issued": "2004-09-09",
+  "downloads": 0,
+  "reason": "curated: the darling",
+  "charCount": 424934,
+  "coverUrl": "/covers/13416.jpg"
+ },
+ {
+  "id": 14741,
+  "title": "Духовные оды",
+  "authors": [
+   {
+    "name": "Derzhavin, Gavriil Romanovich",
+    "birth": 1743,
+    "death": 1816
+   }
+  ],
+  "language": "ru",
+  "subjects": [
+   "Poetry"
+  ],
+  "bookshelves": [
+   "Category: Poetry",
+   "Category: Russian Literature",
+   "Category: Religion/Spirituality"
+  ],
+  "lcc": [
+   "PG"
+  ],
+  "issued": "2005-01-20",
+  "downloads": 0,
+  "reason": "ru",
+  "charCount": 220534,
+  "coverUrl": "/covers/14741.jpg"
+ },
+ {
+  "id": 16527,
+  "title": "1001 задача для умственного счета",
+  "authors": [
+   {
+    "name": "Rachinskii, Sergei Aleksandrovich",
+    "birth": 1836,
+    "death": 1902
+   }
+  ],
+  "language": "ru",
+  "subjects": [
+   "Word problems (Mathematics)",
+   "Mathematics -- Problems, exercises, etc."
+  ],
+  "bookshelves": [
+   "Category: Mathematics",
+   "Category: Teaching & Education"
+  ],
+  "lcc": [
+   "QA"
+  ],
+  "issued": "2005-08-14",
+  "downloads": 0,
+  "reason": "ru",
+  "charCount": 271449,
+  "coverUrl": "/covers/16527.jpg"
+ },
+ {
+  "id": 18857,
+  "title": "A Journey to the Centre of the Earth",
+  "authors": [
+   {
+    "name": "Verne, Jules",
+    "birth": 1828,
+    "death": 1905
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Science fiction",
+   "Adventure stories",
+   "Earth (Planet) -- Core -- Fiction",
+   "Voyages, Imaginary -- Fiction"
+  ],
+  "bookshelves": [
+   "Science Fiction",
+   "Movie Books",
+   "Category: Science-Fiction & Fantasy",
+   "Category: Adventure",
+   "Category: Novels",
+   "Category: Classics of Literature",
+   "Category: French Literature"
+  ],
+  "lcc": [
+   "PQ"
+  ],
+  "issued": "2006-07-18",
+  "downloads": 0,
+  "reason": "curated: journey to the centre of the earth",
+  "charCount": 517824,
+  "coverUrl": "/covers/18857.jpg"
+ },
+ {
+  "id": 23058,
+  "title": "The Queen Of Spades",
+  "authors": [
+   {
+    "name": "Pushkin, Aleksandr Sergeevich",
+    "birth": 1799,
+    "death": 1837
+   },
+   {
+    "name": "Twitchell, H. [Translator]",
+    "birth": null,
+    "death": null
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Russia -- Social life and customs -- Fiction",
+   "Gambling -- Fiction",
+   "Russian fiction -- Translations into English"
+  ],
+  "bookshelves": [
+   "Opera",
+   "Category: Short Stories",
+   "Category: Classics of Literature",
+   "Category: Russian Literature"
+  ],
+  "lcc": [
+   "PG"
+  ],
+  "issued": "2007-10-17",
+  "downloads": 0,
+  "reason": "curated: the queen of spades",
+  "charCount": 40291,
+  "coverUrl": "/covers/23058.jpg"
+ },
+ {
+  "id": 28054,
+  "title": "The Brothers Karamazov",
+  "authors": [
+   {
+    "name": "Dostoyevsky, Fyodor",
+    "birth": 1821,
+    "death": 1881
+   },
+   {
+    "name": "Garnett, Constance",
+    "birth": null,
+    "death": null
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Didactic fiction",
+   "Fathers and sons -- Fiction",
+   "Russia -- Social life and customs -- 1533-1917 -- Fiction",
+   "Brothers -- Fiction"
+  ],
+  "bookshelves": [
+   "Best Books Ever Listings",
+   "Category: Novels",
+   "Category: Classics of Literature",
+   "Category: Russian Literature"
+  ],
+  "lcc": [
+   "PG"
+  ],
+  "issued": "2009-02-12",
+  "downloads": 0,
+  "reason": "curated: the brothers karamazov",
+  "charCount": 2039141,
+  "coverUrl": "/covers/28054.jpg"
+ },
+ {
+  "id": 30774,
+  "title": "Московия в представлении иностранцев XVI-XVII в.",
+  "authors": [
+   {
+    "name": "Apostol, P. N. (Pavel Natanovich)",
+    "birth": 1872,
+    "death": 1942
+   },
+   {
+    "name": "Lukomskii, G. K. (Georgii Kreskent'evich)",
+    "birth": null,
+    "death": null
+   },
+   {
+    "name": "Arnshtam, Aleksandr Martinovich",
+    "birth": null,
+    "death": null
+   }
+  ],
+  "language": "ru",
+  "subjects": [
+   "Russia -- Description and travel"
+  ],
+  "bookshelves": [
+   "Category: History - European",
+   "Category: History - Medieval/Middle Ages",
+   "Category: History - Modern (1750+)"
+  ],
+  "lcc": [
+   "DK"
+  ],
+  "issued": "2009-12-28",
+  "downloads": 0,
+  "reason": "ru",
+  "charCount": 102381,
+  "coverUrl": "/covers/30774.jpg"
+ },
+ {
+  "id": 37196,
+  "title": "Женское международное движение: Сборник статей",
+  "authors": [
+   {
+    "name": "Various",
+    "birth": null,
+    "death": null
+   }
+  ],
+  "language": "ru",
+  "subjects": [
+   "Women's rights",
+   "Women and socialism"
+  ],
+  "bookshelves": [
+   "Category: Essays, Letters & Speeches",
+   "Category: History - Other",
+   "Category: History - Modern (1750+)",
+   "Category: Gender & Sexuality Studies",
+   "Category: Sociology",
+   "Category: Politics"
+  ],
+  "lcc": [
+   "HX"
+  ],
+  "issued": "2011-08-24",
+  "downloads": 0,
+  "reason": "ru",
+  "charCount": 72242,
+  "coverUrl": "/covers/37196.jpg"
+ },
+ {
+  "id": 47935,
+  "title": "Fathers and Sons",
+  "authors": [
+   {
+    "name": "Turgenev, Ivan Sergeevich",
+    "birth": 1818,
+    "death": 1883
+   },
+   {
+    "name": "Hogarth, C. J. (Charles James)",
+    "birth": null,
+    "death": null
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Historical fiction",
+   "Fathers and sons -- Fiction",
+   "Domestic fiction",
+   "Russia -- Social life and customs -- 1533-1917 -- Fiction",
+   "Russia -- Social conditions -- 1801-1917 -- Fiction",
+   "Nihilism (Philosophy) -- Fiction"
+  ],
+  "bookshelves": [
+   "Category: Novels",
+   "Category: Russian Literature"
+  ],
+  "lcc": [
+   "PG"
+  ],
+  "issued": "2015-01-10",
+  "downloads": 0,
+  "reason": "curated: fathers and sons",
+  "charCount": 487927,
+  "coverUrl": "/covers/47935.jpg"
+ },
+ {
+  "id": 64317,
+  "title": "The Great Gatsby",
+  "authors": [
+   {
+    "name": "Fitzgerald, F. Scott (Francis Scott)",
+    "birth": 1896,
+    "death": 1940
+   }
+  ],
+  "language": "en",
+  "subjects": [
+   "Psychological fiction",
+   "First loves -- Fiction",
+   "Married women -- Fiction",
+   "Rich people -- Fiction",
+   "Long Island (N.Y.) -- Fiction"
+  ],
+  "bookshelves": [
+   "Category: Novels",
+   "Category: Classics of Literature",
+   "Category: American Literature"
+  ],
+  "lcc": [
+   "PS"
+  ],
+  "issued": "2021-01-17",
+  "downloads": 0,
+  "reason": "curated: the great gatsby",
+  "charCount": 306553,
+  "coverUrl": "/covers/64317.jpg"
+ }
+]
