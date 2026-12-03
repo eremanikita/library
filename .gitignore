@@ -1,0 +1,25 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+
+# Данные и артефакты (восстанавливаются скриптами fetch-data / seed / reindex)
+data/library.db
+data/library.db-journal
+data/library.db-shm
+data/library.db-wal
+data/texts/
+data/raw/
+*.log
+
+# Секреты
+.env
+.env.local
+
+# HF-кэш и python
+ai-service/.venv/
+__pycache__/
+*.pyc
+.npmrc

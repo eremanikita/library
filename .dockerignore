@@ -1,0 +1,11 @@
+node_modules
+.next
+.git
+data/raw
+data/texts
+data/books.json
+ai-service/.venv
+ai-service/__pycache__
+eval
+*.log
+.env
