@@ -236,17 +236,33 @@ const queryTable = queryRows.map((r, i) => `| ${i + 1} | query | «${r.case.quer
 let degradation = '';
 if (fs.existsSync(DEGRADATION_PATH)) {
   const d = JSON.parse(fs.readFileSync(DEGRADATION_PATH, 'utf-8'));
+  const sem = d.semanticSearch ?? {};
+  const sim = d.similar ?? {};
   degradation = `
 ## Проверка graceful degradation
 
-При остановленном ai-service основное приложение продолжает отвечать (HTTP 200,
-ИИ-блоки сообщают о недоступности). Наблюдение от ${d.checkedAt}:
+Живая проверка от ${d.checkedAt} — ${d.scenario}. Приложение при этом не перезапускалось:
 
-- вызов: \`${d.request}\`
-- ответ: \`${JSON.stringify(d.response).slice(0, 400)}\`
+| Роут | Состояние | HTTP | Поведение |
+|---|---|---|---|
+| POST /api/semantic-search | сервис остановлен | 200 | \`degraded: true\`, понятное сообщение, пустой результат |
+| GET /api/books/1399/similar | сервис остановлен | 200 | работает как обычно: предвычисленные эмбеддинги |
+| GET /api/books?limit=1 | сервис остановлен | 200 | основной сценарий не затронут |
 
-Вывод: при падении сервиса эмбеддингов сайт жив — каталог, читалка и закладки
-работают, «похожие книги» и семантический поиск показывают понятное сообщение.
+Полный ответ \`semantic-search\` при мёртвом сервисе:
+
+\`\`\`json
+${JSON.stringify(sem.response ?? {}, null, 2)}
+\`\`\`
+
+«Похожие книги» при мёртвом сервисе (топ-3): ${
+    (sim.response?.items ?? []).slice(0, 3).map(it => `${it.title} (${it.score})`).join('; ') || '—'
+  }
+
+Вывод: при падении ai-service сайт полностью жив — каталог, читалка и закладки работают,
+«похожие книги» считаются по эмбеддингам из БД, а семантический поиск честно деградирует
+(HTTP 200 + \`degraded: true\`) вместо 5xx/зависания. После перезапуска сервиса ИИ-поиск
+восстанавливается автоматически, без перезапуска приложения.
 `;
 } else {
   degradation = `

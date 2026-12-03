@@ -1,0 +1,45 @@
+{
+  "checkedAt": "03.12.2026, 14:02:30",
+  "scenario": "прод-сборка next start, порт 3000; ai-service остановлен командой kill на ~1 мин",
+  "semanticSearch": {
+    "request": "POST /api/semantic-search {\"query\":\"война и Наполеон, Россия\"}",
+    "response": {
+      "provider": "embeddings",
+      "model": null,
+      "degraded": true,
+      "message": "ИИ-сервис недоступен, попробуйте позже",
+      "items": [],
+      "tookMs": 3
+    }
+  },
+  "similar": {
+    "request": "GET /api/books/1399/similar?limit=6",
+    "response": {
+      "provider": "embeddings",
+      "model": "intfloat/multilingual-e5-small",
+      "degraded": false,
+      "items": [
+        {
+          "id": 2554,
+          "title": "Crime and Punishment",
+          "score": 0.8942
+        },
+        {
+          "id": 2600,
+          "title": "War and Peace",
+          "score": 0.8884
+        },
+        {
+          "id": 8117,
+          "title": "The possessed",
+          "score": 0.8799
+        }
+      ],
+      "note": "показаны топ-3 из 6; полный ответ сокращён для отчёта"
+    }
+  },
+  "catalog": {
+    "request": "GET /api/books?limit=1",
+    "status": 200
+  }
+}
